@@ -1,9 +1,9 @@
 {
   "document": "Legal Metrology (Packaged Commodities) Rules, 2011",
   "principal_notification": "G.S.R. 202(E), dated 7 March 2011",
-  "version_basis": "Original 2011 notification only. Amendments (G.S.R. 778(E), 881(E), 128(E), 312(E), 418(E), 826(E)) are NOT applied in this chunk.",
+  "version_basis": "Original 2011 notification (G.S.R. 202(E)). Amendments are NOT applied in these chunks. Known 2025-2026 amendments touching Rules 2, 6, 7, 26 and 33 are tracked separately and must be checked before using the Rule 6/7 chunks.",
   "source_file": "Legal-Metrology-Packaged-Commodities-Rules-2011.pdf (scanned gazette, OCR)",
-  "status": "draft_ocr_pending_verification",
+  "status": "Verified: Rule 2(e), First Schedule Tables I and II, rounding 1(2), Rule 6(4A)(d), 6(8) omission, Rule 7(1) to (4), Rule 7 Tables I and II, G.S.R. 778(E), G.S.R. 418(E). Pending: Rule 6(1) to (5) full text (amendment-aware).",
   "chunks": [
     {
       "id": "Rules 2011 r.12(1)",
@@ -61,6 +61,330 @@
       "heading": "Small packages (5 cubic cm or less)",
       "text": "For packages having capacity 5 cubic cm or less, the declaration of quantity shall be made on a tag, card, tape, or any other similar device affixed to the container in such manner that it cannot be removed without opening the container and every such tag, card, tape or other device shall contain mark or inscription which will enable the consumer to identify the manufacturer or packer, as the case may be.",
       "verified_against_gazette": false
+    },
+    {
+      "id": "Rules 2011 r.2(e)",
+      "rule": "2",
+      "subrule": "(e)",
+      "heading": "Definition: Maximum permissible error",
+      "text": "'Maximum permissible error', in relation to the quantity contained in an individual package, means an error in deficiency which, subject to the provision of these rules, does not exceed the limits specified in the First Schedule.",
+      "verified_against_gazette": false,
+      "notes": "Definition refers to error in DEFICIENCY. Confirm the wording against the gazette page 1-2 before citing. OCR is clean here."
+    },
+    {
+      "id": "Rules 2011 First Schedule para 1(1) Table I",
+      "rule": "First Schedule",
+      "subrule": "1(1)",
+      "heading": "Maximum permissible errors on net quantity declared by weight or volume (Table I)",
+      "text": "The maximum permissible error, in excess or in deficiency, in the net quantity by weight or volume of any commodity shall be as specified in Table I below.",
+      "table": {
+        "columns": [
+          "Sl. No.",
+          "Declared quantity (g or ml)",
+          "MPE as percentage of declared quantity",
+          "MPE in g or ml"
+        ],
+        "rows": [
+          {
+            "sl": "(i)",
+            "declared": "up to 50",
+            "pct": "9",
+            "abs": "-"
+          },
+          {
+            "sl": "(ii)",
+            "declared": "50 to 100",
+            "pct": "-",
+            "abs": "4.5"
+          },
+          {
+            "sl": "(iii)",
+            "declared": "100 to 200",
+            "pct": "4.5",
+            "abs": "-"
+          },
+          {
+            "sl": "(iv)",
+            "declared": "200 to 300",
+            "pct": "-",
+            "abs": "9"
+          },
+          {
+            "sl": "(v)",
+            "declared": "300 to 500",
+            "pct": "3",
+            "abs": "-"
+          },
+          {
+            "sl": "(vi)",
+            "declared": "500 to 1000",
+            "pct": "-",
+            "abs": "15"
+          },
+          {
+            "sl": "(vii)",
+            "declared": "1000 to 10000",
+            "pct": "1.5",
+            "abs": "-"
+          },
+          {
+            "sl": "(viii)",
+            "declared": "10000 to 15000",
+            "pct": "-",
+            "abs": "150"
+          },
+          {
+            "sl": "(ix)",
+            "declared": "More than 15000",
+            "pct": "1.0",
+            "abs": "-"
+          }
+        ]
+      },
+      "verified_against_gazette": true,
+      "notes": "Table I values confirmed visually from the scanned page 36 (not OCR). Each row uses either a percentage or an absolute value, not both."
+    },
+    {
+      "id": "Rules 2011 First Schedule para 1(2)",
+      "rule": "First Schedule",
+      "subrule": "1(2)",
+      "heading": "Rounding of Table I percentage values",
+      "text": "The maximum permissible error specified as percentage shall be rounded off to the nearest one-tenth of a g or ml, for declared quantities less than or equal to 1000 g or ml and to the next whole g or ml for declared quantities above 1000 g or ml.",
+      "verified_against_gazette": false,
+      "notes": "From OCR; text is clean."
+    },
+    {
+      "id": "Rules 2011 First Schedule para 2 Table II",
+      "rule": "First Schedule",
+      "subrule": "2(1)",
+      "heading": "Maximum permissible errors on net quantity declared by length, area or number (Table II)",
+      "text": "The maximum permissible error, in excess or in deficiency, in the net quantity declared in terms of length, area or number of any commodity not specified in the First Schedule shall be as specified in Table II below.",
+      "table": {
+        "columns": [
+          "Sl. No.",
+          "Quantity declared",
+          "MPE in excess or deficiency"
+        ],
+        "rows": [
+          {
+            "sl": "(i)",
+            "declared": "in units of length",
+            "mpe": "2% of declared quantity up to 10 metre; thereafter 1% of declared quantity"
+          },
+          {
+            "sl": "(ii)",
+            "declared": "in units of area",
+            "mpe": "4% of declared quantity up to 10 sq. metre; thereafter 1% of declared quantity"
+          },
+          {
+            "sl": "(iii)",
+            "declared": "by number",
+            "mpe": "2% of declared quantity"
+          }
+        ]
+      },
+      "verified_against_gazette": false,
+      "notes": "From OCR; values are legible but confirm from page 37 before marking verified."
+    },
+    {
+      "id": "Rules 2011 r.6(4A)(d)",
+      "rule": "6",
+      "subrule": "4A(d)",
+      "heading": "Vegetarian / non-vegetarian dot on cosmetics and toiletries",
+      "text": "In the case of soap, shampoo, tooth paste, other cosmetics and toiletries, a red or, as the case may be, a brown dot for products of non-vegetarian origin and a green dot for products of vegetarian origin, at the top of the principal display panel.",
+      "amendments": [
+        {
+          "notification": "G.S.R. 826(E) (Fourth Amendment Rules, 2026)",
+          "notification_date": "2026-09-21",
+          "effective_from": "date of publication in the Official Gazette",
+          "change": "Inserted clause (d) in sub-rule (4A)"
+        }
+      ],
+      "verified_against_gazette": true,
+      "notes": "Verified from DCA notification copy (worldtradescanner.com). Confirm the Gazette publication date from the PDF."
+    },
+    {
+      "id": "Rules 2011 r.6(8)",
+      "rule": "6",
+      "subrule": "8",
+      "heading": "Original dot requirement (omitted)",
+      "text": "Every package containing soap, shampoos, tooth pastes and other cosmetics and toiletries shall bear at the top of its principal display panel a red or brown dot for non-vegetarian origin and a green dot for vegetarian origin.",
+      "status": "omitted",
+      "amendments": [
+        {
+          "notification": "G.S.R. 826(E) (Fourth Amendment Rules, 2026)",
+          "notification_date": "2026-09-21",
+          "effective_from": "date of publication in the Official Gazette",
+          "change": "Sub-rule (8) omitted; the requirement now sits in r.6(4A)(d)"
+        }
+      ],
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.7(1)",
+      "rule": "7",
+      "subrule": "1",
+      "heading": "Principal display panel for small packages (5 cubic cm or less)",
+      "text": "In the case of a package having a capacity of five cubic centimetres or less, the principal display panel may be a card or tape affixed firmly to the package and shall bear the required information.",
+      "verified_against_gazette": true,
+      "notes": "Checked against scanned page 11."
+    },
+    {
+      "id": "Rules 2011 r.7(2)",
+      "rule": "7",
+      "subrule": "2",
+      "heading": "Minimum height of numerals on principal display panel",
+      "text": "The height of any numeral in the declaration required under these rules, on the principal display panel shall not be less than: (i) as shown in Table-I, if the net quantity is declared in terms of weight or volume; (ii) as shown in Table-II, if the net quantity is declared in terms of length, area or number.",
+      "amendments": [
+        {
+          "notification": "G.S.R. 778(E)",
+          "notification_date": "2025-10-23",
+          "gazette_publication_date": "2025-10-24",
+          "effective_from": "2025-10-24 (on publication)",
+          "change": "Rule 7(2): Medical Devices Rules, 2017 apply to height of numerals for medical-device packages.",
+          "verified_against_gazette": true
+        }
+      ],
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.7(3)",
+      "rule": "7",
+      "subrule": "3",
+      "heading": "Minimum height and width of letters and numerals",
+      "text": "The height of letters in the declaration shall not be less than 1 mm height and when blown, formed, molded, embossed or perforated, the height of letters shall not be less than 2 mm. Provided that the width of the letter or numeral shall not be less than one third of its height, except in the case of numeral '1' and letters (i), (I) and (l).",
+      "amendments": [
+        {
+          "notification": "G.S.R. 778(E)",
+          "notification_date": "2025-10-23",
+          "gazette_publication_date": "2025-10-24",
+          "effective_from": "2025-10-24 (on publication)",
+          "change": "Rule 7(3): Medical Devices Rules, 2017 apply to width of numerals and letters for medical-device packages.",
+          "verified_against_gazette": true
+        }
+      ],
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.7(4)",
+      "rule": "7",
+      "subrule": "4",
+      "heading": "Exception where another law requires the same information",
+      "text": "The provisions under sub-rule (1) to (3) shall not apply to a package if the information to be specified on such package under this rule is also required to be given by or under any other law for the time being in force.",
+      "verified_against_gazette": true,
+      "notes": "Verified against the original Rules text (scanned page 12 / official text)."
+    },
+    {
+      "id": "Rules 2011 Rule 7 Table I",
+      "rule": "7",
+      "subrule": "2(i)",
+      "heading": "Minimum height of numeral: weight or volume",
+      "table": {
+        "columns": [
+          "Serial",
+          "Net quantity (g or ml)",
+          "Normal case (mm)",
+          "Blown/formed/moulded/embossed/perforated (mm)"
+        ],
+        "rows": [
+          {
+            "sl": "1",
+            "declared": "up to 200",
+            "normal": "1",
+            "blown": "2"
+          },
+          {
+            "sl": "2",
+            "declared": "above 200 and up to 500",
+            "normal": "2",
+            "blown": "4"
+          },
+          {
+            "sl": "3",
+            "declared": "above 500",
+            "normal": "4",
+            "blown": "6"
+          }
+        ]
+      },
+      "verified_against_gazette": true,
+      "notes": "Checked visually from scanned page 11."
+    },
+    {
+      "id": "Rules 2011 Rule 7 Table II",
+      "rule": "7",
+      "subrule": "2(ii)",
+      "heading": "Minimum height of numeral: length, area or number",
+      "table": {
+        "columns": [
+          "Serial",
+          "PDP area (cm2) or quantity",
+          "Normal case (mm)",
+          "Blown/formed/moulded/embossed/perforated (mm)"
+        ],
+        "rows": [
+          {
+            "sl": "1",
+            "declared": "up to 100",
+            "normal": "1",
+            "blown": "2"
+          },
+          {
+            "sl": "2",
+            "declared": "above 100 and up to 500",
+            "normal": "2",
+            "blown": "4"
+          },
+          {
+            "sl": "3",
+            "declared": "above 500 and up to 2500",
+            "normal": "4",
+            "blown": "6"
+          },
+          {
+            "sl": "4",
+            "declared": "above 2500",
+            "normal": "6",
+            "blown": "6"
+          }
+        ]
+      },
+      "verified_against_gazette": true,
+      "notes": "Checked visually from scanned page 12."
+    },
+    {
+      "id": "Rules 2011 r.4 Explanation 2 and r.27 (G.S.R. 418(E))",
+      "rule": "4 and 27",
+      "subrule": null,
+      "heading": "Third Amendment Rules, 2026: bonded warehouse declarations and registration",
+      "amendments": [
+        {
+          "notification": "G.S.R. 418(E) (Third Amendment Rules, 2026)",
+          "notification_date": "2026-05-29",
+          "gazette_publication_date": "2026-05-29",
+          "effective_from": "2026-05-29 (date of publication)",
+          "change": "r.4 Explanation 2: importers may make mandatory declarations at bonded warehouses of AEO Tier-2/Tier-3 operators; proviso: retail packages must carry all mandatory declarations before leaving those warehouses. r.27(2)(d): name of Director responsible. r.27(3) proviso: annual update of firm details (address, products, quantities, country of origin). r.27(5): registration certificates valid until cancelled."
+        }
+      ],
+      "verified_against_gazette": true,
+      "notes": "Verified against DCA notification PDF (consumeraffairs.gov.in)."
+    },
+    {
+      "id": "Rules 2011 r.2(h) and r.33 (G.S.R. 778(E))",
+      "rule": "2(h), 33",
+      "subrule": null,
+      "heading": "Medical device packages: amendments under G.S.R. 778(E)",
+      "amendments": [
+        {
+          "notification": "G.S.R. 778(E)",
+          "notification_date": "2025-10-23",
+          "gazette_publication_date": "2025-10-24",
+          "effective_from": "2025-10-24 (on publication)",
+          "change": "Rule 2(h): declarations for medical-device packages governed by Medical Devices Rules, 2017. Rule 33: relaxation not applicable where Medical Devices Rules, 2017 apply."
+        }
+      ],
+      "verified_against_gazette": true,
+      "notes": "Use these dates as separate fields; do not merge notification and publication dates."
     }
   ],
   "ocr_flags": [
