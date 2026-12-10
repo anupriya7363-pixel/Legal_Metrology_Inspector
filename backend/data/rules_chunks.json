@@ -848,6 +848,59 @@
       "text": "The disposal of the seized packages shall be made in accordance with the provisions of the Code of Criminal Procedure, 1973 (2 of 1974).",
       "page": "26-27 (printed 62-63)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.21(1)",
+      "rule": "21",
+      "subrule": "1",
+      "heading": "Inspection of quantity and error in packages at premises of wholesale or retail dealer",
+      "text": "Ordinarily, any test in relation to the net quantity contained in a package shall not be carried out at the premises of the retail dealer or the wholesale dealer, unless-",
+      "items": [
+        "(i) a complaint is received by the Director or the Controller or any Legal Metrology Officer to the effect that the package sold or delivered to the complainant does not contain the quantity declared on such package or on the label affixed thereto;",
+        "(ii) the Director or the Controller or any Legal Metrology Officer has reason to suspect that any package has been tampered with or that there has been any pilferage or leakage of the commodity contained in the packages;",
+        "(iii) the Director or the Controller or any Legal Metrology Officer has reason to suspect that any package, or any label affixed thereto, does not bear thereon all or any of the declarations which are required to be made under these rules."
+      ],
+      "page": "27 (printed 63)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.21(2)",
+      "rule": "21",
+      "subrule": "2",
+      "heading": "Verification of quantity during test at dealer premises",
+      "text": "Where any test is carried out in pursuance of the provisions of sub-rule (1), the Director, Controller or any Legal Metrology Officer shall verify whether the quantity contained in the package corresponds to the quantity declared on such packages or any label affixed thereto and where quantity contained in package is less than the declared quantity, whether the deficiency is more than the maximum permissible error in relation to that commodity.",
+      "page": "27 (printed 63)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.21(3)",
+      "rule": "21",
+      "subrule": "3",
+      "heading": "Seizure and action where deficiency exceeds maximum permissible error at dealer premises",
+      "text": "Where the Director, Controller or any Legal Metrology Officer finds on a test carried out under this rule that the error in deficiency in any package kept or stored for sale, distribution or delivery at the premises of the retail or wholesale dealer is more than the maximum permissible error in relation to that commodity, he shall seize such package and take appropriate action against the retail dealer or the wholesale dealer, as the case may be, in accordance with the provisions of the Act:",
+      "provisos": [
+        "Provided that where the package bears the legend 'when packed', no punitive action shall be taken against the retail dealer or wholesale dealer if the Director, Controller or any Legal Metrology Officer is satisfied after necessary test that the deficiency in the net quantity contained in package is due to environmental conditions."
+      ],
+      "page": "27-28 (printed 63-64)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.21(4)",
+      "rule": "21",
+      "subrule": "4",
+      "heading": "Retail dealer liberty to sell where quantity conforms or deficiency within maximum permissible error",
+      "text": "Where as a result of any test made under this rule, it is found that the net quantity contained in the package conforms to the declared quantity or where there is a deficiency, such deficiency is not more than the maximum permissible error, the retail dealer shall be at liberty to sell or deliver or distribute such commodity at the price determined on the basis of the quantity found on such tests.",
+      "page": "28 (printed 64)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.21(5)",
+      "rule": "21",
+      "subrule": "5",
+      "heading": "Enquiry into source of packages lacking declarations",
+      "text": "Where, as a result of any test made under this rule, it is found that any package, or any label affixed thereto, does not bear thereon all or any of the declarations required to be made under these rules, it shall be lawful for the Director, Controller or any Legal Metrology Officer to make such enquiries as to the source from which such package was received by the whole sale dealer or the retail dealer as the case may be, as he may think fit.",
+      "page": "28 (printed 64)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
