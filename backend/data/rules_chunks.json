@@ -3,7 +3,7 @@
   "principal_notification": "G.S.R. 202(E), dated 7 March 2011",
   "version_basis": "Original 2011 notification (G.S.R. 202(E)). Amendments are NOT applied in these chunks. Known 2025-2026 amendments touching Rules 2, 6, 7, 26 and 33 are tracked separately and must be checked before using the Rule 6/7 chunks.",
   "source_file": "Legal-Metrology-Packaged-Commodities-Rules-2011.pdf (scanned gazette, OCR)",
-  "status": "Verified: Rule 2(e), First Schedule Tables I and II, rounding 1(2), Rule 6(4A)(d), 6(8) omission, Rule 7(1) to (4), Rule 7 Tables I and II, G.S.R. 778(E), G.S.R. 418(E). Pending: Rule 6(1) to (5) full text (amendment-aware).",
+  "status": "Verified: Rule 2(e), First Schedule Tables I and II, rounding 1(2), Rule 6(4A)(d), 6(8) omission, Rule 7(1) to (4), Rule 7 Tables I and II, G.S.R. 778(E), G.S.R. 418(E). Pending: Rule 6(1) to (5) full text (amendment-aware). | Rule 6(1)(a) to (g) added from OCR (needs visual check); Rule 6(2) to (5) pending.",
   "chunks": [
     {
       "id": "Rules 2011 r.12(1)",
@@ -385,6 +385,134 @@
       ],
       "verified_against_gazette": true,
       "notes": "Use these dates as separate fields; do not merge notification and publication dates."
+    },
+    {
+      "rule": "6",
+      "subrule": "1",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1) lead-in",
+      "heading": "Declarations to be made on every package (lead-in)",
+      "page": "7",
+      "text": "Every package shall bear thereon or on label securely affixed thereto, a definite, plain and conspicuous declaration made in accordance with the provisions of this chapter as, to-"
+    },
+    {
+      "rule": "6",
+      "subrule": "1(a)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(a)",
+      "heading": "Name and address of manufacturer / packer / importer",
+      "page": "7",
+      "text": "(a) the name and address of the manufacturer, or where the manufacturer is not the packer, the name and address of the manufacturer and packer and for any imported package the name and address of the importer shall be mentioned.",
+      "explanations": [
+        "Explanation I: If any name and address of a company is mentioned on the label without any qualifying words 'manufactured by' or 'packed by', it shall be presumed that such name and address shall be that of the manufacturer and the liability shall be determined accordingly.",
+        "Explanation II: If the brand name and address of the brand owner appear on the label as a marketer, then the brand owner shall be held responsible for any violation of these rules and action as may be required shall be initiated against the deemed manufacturer; and in the event of more than one name and address appearing in the label, prosecution shall be launched against the manufacturer indicated on the label in the first place and not against all of them.",
+        "Explanation III: In respect of packages containing food articles, the provisions of this sub-rule shall not apply, and instead, the requirement of the Prevention of Food Adulteration Act, 1954 (37 of 1954) and the rules made thereunder shall apply."
+      ]
+    },
+    {
+      "rule": "6",
+      "subrule": "1(b)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(b)",
+      "heading": "Common or generic name; multiple products",
+      "page": "7",
+      "text": "(b) The common or generic names of the commodity contained in the package and in case of packages with more than one product, the name and number or quantity of each product shall be mentioned on the package."
+    },
+    {
+      "rule": "6",
+      "subrule": "1(c)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(c)",
+      "heading": "Net quantity in standard unit",
+      "page": "7",
+      "text": "(c) The net quantity, in terms of the standard unit of weight or measure, of the commodity contained in the package or where the commodity is packed or sold by number, the number of the commodity contained in the package shall be mentioned."
+    },
+    {
+      "rule": "6",
+      "subrule": "1(d)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(d)",
+      "heading": "Month and year of manufacture / pre-packing / import",
+      "page": "7-8",
+      "text": "(d) The month and year in which the commodity is manufactured or pre-packed or imported shall be mentioned in the package:",
+      "provisos": [
+        "Provided that for Packages containing food articles, the provisions of the Prevention of Food Adulteration Act 1954 (37 of 1954) and the rules made thereunder shall apply:",
+        "Provided further that nothing in this sub-clause shall apply in case of packages containing seeds which are labeled and certified under the provisions of the Seeds Act, 1966 (54 of 1966) and the rules made thereunder:",
+        "Provided that a manufacturer may indicate the month and year using a rubber stamp without overwriting:",
+        "Provided also that for packages containing cosmetics products, the provisions of the Drugs and Cosmetics Rules, 1945 shall apply."
+      ],
+      "explanations": [
+        "Explanation I: The month and the year in which commodity is pre-packed may be expressed either in words, or by numerals indicating the month and the year, or by both."
+      ],
+      "notes": "OCR errors noted in neighbouring text only; the cosmetics proviso is OCR-clean. Visual check still recommended for the full (d) provisos."
+    },
+    {
+      "rule": "6",
+      "subrule": "1(e)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(e)",
+      "heading": "Retail sale price (MRP)",
+      "page": "8",
+      "text": "(e) the retail sale price of the package;",
+      "provisos": [
+        "Provided that for packages containing alcoholic beverages or spirituous liquor, the State Excise Laws and the rules made thereunder shall be applicable within the State in which it is manufactured and where the state excise laws and rules made thereunder do not provide for declaration of retail sale price, the provisions of these rules shall apply."
+      ]
+    },
+    {
+      "rule": "6",
+      "subrule": "1(f)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "ocr_extracted_needs_visual_check",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(f)",
+      "heading": "Dimensions where relevant",
+      "page": "8",
+      "text": "(f) Where the sizes of the commodity contained in the package are relevant, the dimensions of the commodity contained in the package and if the dimensions of the different pieces are different, the dimensions of each such different piece shall be mentioned."
+    },
+    {
+      "rule": "6",
+      "subrule": "1(g)",
+      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "ocr_status": "proviso_B_visually_verified; rest_ocr_only",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(g)",
+      "heading": "Other matters specified in the Rules",
+      "page": "8-9",
+      "text": "(g) such other matter as are specified in these rules:",
+      "provisos": [
+        "(A) no declaration as to the month and year in which the commodity is manufactured or pre-packed shall be required to be made on: (i) any package containing bidi or incense sticks; (ii) any domestic liquefied petroleum gas cylinder of 14.2 kg or 5 kg, bottled and marketed by a public sector undertaking;",
+        "(B) where any packaging material bearing thereon the month in which any commodity was expected to have been pre-packed is not exhausted during that month, such packaging material may be used for pre-packing the concerned commodity produced or manufactured during the next succeeding month and not thereafter, but the Central Government may, if satisfied that such packaging material could not be exhausted during the period aforesaid by reason of any circumstance beyond the control of the manufacturer or packer, extend the time during which such packaging material may be used, and where any such packaging material is exhausted before the expiry of the month indicated thereon, the packaging material intended to be used during the next succeeding month may be used for pre-packing the concerned commodity: Provided that the said provision shall not apply to packages containing food products, where the 'Best before' or 'Use before' period is ninety days or less from the date of manufacture or packing.'",
+        "(C) no declaration as to the retail sale price shall be required to be made on: (i) any package containing bidi; (ii) any domestic liquefied petroleum gas cylinder of which the price is covered under the Administrative Price Mechanism of the Government."
+      ],
+      "notes": "Proviso (B) end checked visually on page 9; OCR 'Sanitary' error corrected to 'packing'. Rest of (g) still OCR-only."
     }
   ],
   "ocr_flags": [
