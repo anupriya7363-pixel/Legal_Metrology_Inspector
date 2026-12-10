@@ -9,9 +9,9 @@
       "id": "Rules 2011 r.12(1)",
       "rule": "12",
       "subrule": "1",
-      "heading": "Manner in which declaration of quantity shall be",
+      "heading": "Manner in which declaration of quantity shall be made",
       "text": "The declaration of quantity shall be expressed in terms of such unit of weight, measure or number or a combination of weight, measure or number as would give an accurate and adequate information to the consumer with regard to the quantity of the commodity contained in the package.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.12(2)",
@@ -19,7 +19,7 @@
       "subrule": "2",
       "heading": "Unit of declaration by commodity type",
       "text": "Except in the cases of commodities specified in the Fourth Schedule, the declaration of quantity shall be in terms of the unit of: (a) mass, if the commodity is solid, semi-solid, viscous or a mixture of solid and liquid; (b) length, if the commodity is sold by linear measure; (c) area, if the commodity is sold by area measure; (d) volume, if the commodity is liquid or is sold by cubic measure; or (e) number, if the commodity is sold by number.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.12(3)",
@@ -27,7 +27,7 @@
       "subrule": "3",
       "heading": "Optional additional count declaration",
       "text": "Where the declaration of quantity has been made in terms of mass, the manufacturer or importer or, as the case may be, the packer may, at his option make an additional declaration on the package as to the number of commodities contained in the package.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.12(4)",
@@ -35,7 +35,7 @@
       "subrule": "4",
       "heading": "Dimensions or number declaration where needed",
       "text": "Where the declaration of quantity by weight or measure or number is not sufficient to give to the consumer full information with regard to the dimensions or number of commodity contained in the package, such declaration shall be accompanied by a declaration of the dimensions or number, or both, where necessary, of the commodity contained in the package.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.12(5)",
@@ -43,15 +43,15 @@
       "subrule": "5",
       "heading": "Additional information on same panel",
       "text": "Where it is necessary to communicate to the consumer any additional information about the commodity contained in a package, such information shall also appear on the same panel in which the other information, as required by these rules, have been indicated.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.12(6)",
       "rule": "12",
       "subrule": "6",
       "heading": "No misleading words in quantity declaration",
-      "text": "The declaration of quantity shall not contain any word or expression which tends to create an exaggerated, misleading or inadequate impression as to the quantity of the commodity contained in the package, for example, words or expressions like 'minimum', 'not less than', 'average', 'about', 'approximately' or other words of a similar nature.",
-      "verified_against_gazette": false,
+      "text": "The declaration of quantity shall not contain any word or expression which tends to create an exaggerated, misleading or inadequate impression as to the quantity of the commodity contained in the package, for example, words or expressions like-'minimum', 'not less than', 'average', 'about', approximately' or other words of a similar nature.",
+      "verified_against_gazette": true,
       "notes": "Directly relevant to net quantity checks: words like 'approximately' or 'about' in a quantity declaration are a violation."
     },
     {
@@ -60,7 +60,7 @@
       "subrule": "7",
       "heading": "Small packages (5 cubic cm or less)",
       "text": "For packages having capacity 5 cubic cm or less, the declaration of quantity shall be made on a tag, card, tape, or any other similar device affixed to the container in such manner that it cannot be removed without opening the container and every such tag, card, tape or other device shall contain mark or inscription which will enable the consumer to identify the manufacturer or packer, as the case may be.",
-      "verified_against_gazette": false
+      "verified_against_gazette": true
     },
     {
       "id": "Rules 2011 r.2(e)",
@@ -555,7 +555,6 @@
     }
   ],
   "ocr_flags": [
-    "The OCR gave the heading of the following rule as '43'. Context suggests it is Rule 13 ('Statement of units of weight, measure or number'). Verify from the gazette before using the number.",
-    "Rule 12 text was taken from OCR. It reads cleanly, but numbers and punctuation must be checked against the gazette PDF before the chunk is marked verified."
+    "Rule 13 heading confirmed on scan page 17 (printed 53): 13. Statement of units of weight, measure or number."
   ]
 }
