@@ -822,6 +822,32 @@
       "text": "For non-compliance of the provisions of this rule, action may be taken after seizing five representative samples of the packages as evidence and the rest of the packages may be released once compliance is ensured by the manufacturer or the packer, as the case may be.",
       "page": "25-26 (printed 61-62)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.20(1)",
+      "rule": "20",
+      "subrule": "1",
+      "heading": "Action to be taken on completion of inspection of packages at premises of manufacturer or packer",
+      "text": "If it appears from the report referred to in sub-rule (3) of rule 19 that,- (a) the statistical average of the net quantity contained in the packages drawn as samples under that rule is lesser than the quantity declared on the packages or on the labels affixed thereto, or any such package shows an error in deficiency greater than the maximum permissible error, or (b) any such package does not bear thereon or on label affixed thereto the declarations to be made under these rules, the Director, Controller or any Legal Metrology Officer shall take action as given below, namely:-",
+      "items": [
+        "(i) seize the packages drawn by him as samples and shall take adequate steps for the safe custody of the seized packages until they are produced in the appropriate court as evidence;",
+        "(ii) based on the evidence initiate action for violations of the provisions of the Act and these rules:"
+      ],
+      "provisos": [
+        "Provided that no such action shall be taken if fresh tests are carried out under sub-rule (4) of rule 19, but if after such fresh tests any such error or omission as is referred to in this sub-rule is detected, the Director, Controller or any Legal Metrology Officer shall take appropriate action as specified in this sub-rule in accordance with the provisions of the Act against the manufacturer or, as the case may be, the packer."
+      ],
+      "notes": "Scan has no sub-rule (2). Numbering goes from (1) to (3).",
+      "page": "26 (printed 62)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.20(3)",
+      "rule": "20",
+      "subrule": "3",
+      "heading": "Disposal of seized packages",
+      "text": "The disposal of the seized packages shall be made in accordance with the provisions of the Code of Criminal Procedure, 1973 (2 of 1974).",
+      "page": "26-27 (printed 62-63)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
