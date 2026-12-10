@@ -502,7 +502,7 @@
       "rule": "6",
       "subrule": "1(g)",
       "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
-      "ocr_status": "proviso_B_visually_verified; rest_ocr_only",
+      "ocr_status": "proviso_A_and_B_visually_verified; proviso_C_pending",
       "verified_against_gazette": false,
       "amendments": [],
       "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
@@ -515,7 +515,7 @@
         "(B) where any packaging material bearing thereon the month in which any commodity was expected to have been pre-packed is not exhausted during that month, such packaging material may be used for pre-packing the concerned commodity produced or manufactured during the next succeeding month and not thereafter, but the Central Government may, if satisfied that such packaging material could not be exhausted during the period aforesaid by reason of any circumstance beyond the control of the manufacturer or packer, extend the time during which such packaging material may be used, and where any such packaging material is exhausted before the expiry of the month indicated thereon, the packaging material intended to be used during the next succeeding month may be used for pre-packing the concerned commodity: Provided that the said provision shall not apply to packages containing food products, where the 'Best before' or 'Use before' period is ninety days or less from the date of manufacture or packing.'",
         "(C) no declaration as to the retail sale price shall be required to be made on: (i) any package containing bidi; (ii) any domestic liquefied petroleum gas cylinder of which the price is covered under the Administrative Price Mechanism of the Government."
       ],
-      "notes": "Proviso (B) end checked visually on page 9; OCR 'Sanitary' error corrected to 'packing'. Rest of (g) still OCR-only. Provisos (A) and (C) still to be visually checked."
+      "notes": "Proviso (A) list items (i) bidi/incense and (ii) LPG cylinder seen on the page 9 image. Proviso (B) end checked on page 9. Proviso (C) header seen; item (ii) APM wording still to check visually. Proviso (C) is NOT yet verified."
     }
   ],
   "ocr_flags": [
