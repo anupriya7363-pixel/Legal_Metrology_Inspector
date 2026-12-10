@@ -1,0 +1,151 @@
+{
+  "document": "Legal Metrology Act, 2009 (Act 1 of 2010)",
+  "version_basis": "India Code consolidated text, as on 7 May 2026 (amending Acts: Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023); Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026))",
+  "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2102/1/2009l.pdf",
+  "status": "draft_pending_gazette_verification",
+  "chunks": [
+    {
+      "id": "Act 2009 s.15(6)",
+      "section": "15",
+      "subsection": "6",
+      "heading": "Power of inspection, seizure, etc. (improvement notice)",
+      "text": "If the Director, Controller or legal metrology officer has reasonable ground for believing that any person has failed to comply with any provision of the Act or rules or directions issued, wherever applicable, he may, by a improvement notice served on that person,— (i) state the grounds for believing that the person has failed to comply with the provisions of Act or rules or directions issued; (ii) specify the matters which constitute the person's failure so to comply; (iii) specify the measures which, in the opinion of the said Authority, the person must take, in order to secure compliance; and (iv) require the person to take those measures, within a reasonable period, as may be specified in the said notice.",
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.15(7)",
+      "section": "15",
+      "subsection": "7",
+      "heading": "Failure to comply with improvement notice",
+      "text": "If the person fails to comply with an improvement notice issued under sub-section (6), his registration or approval, as the case may be, shall be suspended or revoked: Provided that the authorised officer may, after giving the person an opportunity of being heard, suspend or revoke the registration or approval granted, as the case may be, for reasons to be recorded in writing.",
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.25",
+      "section": "25",
+      "subsection": null,
+      "heading": "Penalty for use of non-standard weight or measure",
+      "text": "Whoever uses or keeps for use any weight or measure or makes use of any numeration otherwise than in accordance with the standards of weight or measure or the standard of numeration, as the case may be, specified by or under this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to one lakh rupees and for the subsequent offences the fine shall be not less than two lakhs rupees but may extend to five lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 1 lakh", "subsequent": "Rs 2 lakh to Rs 5 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.27",
+      "section": "27",
+      "subsection": null,
+      "heading": "Penalty for manufacture or sale of non-standard weight or measure",
+      "text": "Every person who manufactures or causes to be manufactured or sells or offers, exposes or possesses for sale, any weight or measure which,— (a) does not conform to the standards of weight or measure specified by or under this Act; or (b) which bears thereon any inscription of weight, measure or number which does not conform to the standards of weight, measure or numeration specified by or under this Act, except where he is permitted to do so under this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to one lakh rupees and for the subsequent offences the fine shall be not less than two lakh rupees but may extend to four lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 1 lakh", "subsequent": "Rs 2 lakh to Rs 4 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.28",
+      "section": "28",
+      "subsection": null,
+      "heading": "Penalty for transaction in contravention of prescribed standards",
+      "text": "Whoever makes any transaction, deal or contract in contravention of the standards of weights and measures specified under section 10 shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to fifty thousand rupees and for the subsequent offences the fine shall be not less than one lakh rupees but may extend to two lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 50,000", "subsequent": "Rs 1 lakh to Rs 2 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.29",
+      "section": "29",
+      "subsection": null,
+      "heading": "Penalty for quoting or publishing non-standard units",
+      "text": "Whoever violates section 11 shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to fifty thousand rupees and for the subsequent offences the fine shall be not less than one lakh rupees but may extend to two lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 50,000", "subsequent": "Rs 1 lakh to Rs 2 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.31",
+      "section": "31",
+      "subsection": null,
+      "heading": "Penalty for non-production of documents, etc.",
+      "text": "Whoever, being required by or under this Act or the rules made thereunder to submit returns, maintain any record or register, or being required by the Director or the Controller or any legal metrology officer to produce before him for inspection any weight or measure or any document, register or other record relating thereto, omits or fails without any reasonable excuse, so to do, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty-five thousand rupees and for the subsequent offences the fine shall not be fifty thousand rupees but may extend to one lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 25,000", "subsequent": "Rs 50,000 to Rs 1 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false,
+      "notes": "Consolidated text reads 'shall not be fifty thousand rupees'; likely meant 'shall not be less than'. Confirm from Gazette."
+    },
+    {
+      "id": "Act 2009 s.34",
+      "section": "34",
+      "subsection": null,
+      "heading": "Penalty for sale or delivery of commodities by non-standard weight or measure",
+      "text": "Whoever sells, or causes to be sold, delivers, or causes to be delivered, any commodity, article or thing by any means other than the standard weight or measure or number, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty-five thousand rupees and for the subsequent offences the fine shall not be less than fifty thousand rupees but may extend to one lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 25,000", "subsequent": "Rs 50,000 to Rs 1 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.35",
+      "section": "35",
+      "subsection": null,
+      "heading": "Penalty for rendering services by non-standard weight, measure or number",
+      "text": "Whoever renders or causes to be rendered, any service through means other than the weight or measure or numeration or in terms of any weight, measure or number other than the standard weight or measure, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty-five thousand rupees and for the subsequent offences the fine shall not be less than fifty thousand rupees but may extend to one lakh rupees.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 25,000", "subsequent": "Rs 50,000 to Rs 1 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.36(1)",
+      "section": "36",
+      "subsection": "1",
+      "heading": "Penalty for selling etc. of non-standard packages (including e-commerce)",
+      "text": "Whoever manufactures, packs, imports, sells, distributes, delivers or otherwise transfers, offers, exposes or possesses for sale, or causes to be sold, distributed, delivered or otherwise transferred, offered, exposed for sale, including through digital modes of sale such as e-commerce platforms, online market places or any other digital or electronic means including electronic service providers facilitating such sales, any pre-packaged commodity which does not conform to the declarations on the package as provided in this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than twenty-five lakh rupees but may extend to fifty lakh rupees. Explanation: 'e-commerce' and 'electronic service provider' have the meanings in clauses (16) and (17) of section 2 of the Consumer Protection Act, 2019.",
+      "penalty_summary": {"first": "improvement notice", "second": "up to Rs 5 lakh", "subsequent": "Rs 25 lakh to Rs 50 lakh"},
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.36(2)",
+      "section": "36",
+      "subsection": "2",
+      "heading": "Penalty for error in net quantity",
+      "text": "Whoever manufactures or packs or imports or causes to be manufactured or packed or imported, any pre-packaged commodity, with error in net quantity as may be prescribed shall be punished with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees and for the second offence with fine which may extend to five lakh rupees and for the third or subsequent offence, with fine which may extend to fifty lakh rupees or with imprisonment for a term which may extend to one year or with both.",
+      "penalty_summary": {"first": "Rs 10,000 to Rs 1 lakh fine", "second": "up to Rs 5 lakh fine", "subsequent": "up to Rs 50 lakh fine, or up to 1 year imprisonment, or both"},
+      "linked_rule": "Legal Metrology (Packaged Commodities) Rules, 2011, error in net quantity as prescribed under section 52(2)(q)",
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false
+    },
+    {
+      "id": "Act 2009 s.48(6)",
+      "section": "48",
+      "subsection": "6",
+      "heading": "Compounding of offences (cognizance)",
+      "text": "No court shall take cognizance of an offence punishable under this Act except upon a complaint, in writing, made by— (i) the Director; (ii) the Controller; (iii) any officer authorised by them.",
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false,
+      "notes": "Consumer cannot directly prosecute; complaint must come via Director/Controller/authorised officer."
+    },
+    {
+      "id": "Act 2009 s.50(1)",
+      "section": "50",
+      "subsection": "1",
+      "heading": "Appeals",
+      "text": "Subject to the provisions of sub-section (2), an appeal shall lie,— (a) from every decision or order under sections 15 to 20, section 22, section 25, sections 27 to 39, section 41 or any rule made under sub-section (3) of section 52 by the legal metrology officer appointed under section 13, to the Director; (b) from every decision or order made by the Director of Legal Metrology under sections 15 to 20, section 22, section 25, sections 27 to 39, section 41 or any rule made under sub-section (3) of section 52, to the Central Government or any officer specially authorised in this behalf by that Government; (c) from every decision given by the Controller of Legal Metrology under delegated powers of Director Legal Metrology to the Central Government or any officer not below the rank of Joint Secretary specially authorised in this behalf by that Government; (d) from every decision given or order made under sections 15 to 18, sections 23 to 25, sections 27 to 37, sections 45 to 47 or any rule made under sub-section (3) of section 52 by any legal metrology officer appointed under section 14, to the Controller; and (e) from every decision given or order made by the Controller under sections 15 to 18, sections 23 to 25, sections 27 to 37, sections 45 to 47 or any rule made under sub-section (3) of section 52 not being an order made in appeal under clause (d), to the State Government or any officer specially authorised in this behalf by that Government.",
+      "effective_from": "2026-05-01",
+      "amended_by": "Act 8 of 2026, s.2 and Sch.",
+      "verified_against_gazette": false,
+      "notes": "Appeal time limit is in sub-section (2): 60 days, extendable by a further 60 days."
+    }
+  ]
+}
