@@ -197,11 +197,12 @@
           "notification": "G.S.R. 826(E) (Fourth Amendment Rules, 2026)",
           "notification_date": "2026-09-21",
           "effective_from": "date of publication in the Official Gazette",
-          "change": "Inserted clause (d) in sub-rule (4A)"
+          "change": "Inserted clause (d) in sub-rule (4A). Sub-rule (4A) lead-in: 'Nothing in this rule shall preclude ... to declare the following ... in addition to the mandatory declarations'. Therefore the veg/non-veg dot is an OPTIONAL additional declaration, not mandatory."
         }
       ],
-      "verified_against_gazette": true,
-      "notes": "Verified from DCA notification copy (worldtradescanner.com). Confirm the Gazette publication date from the PDF."
+      "verified_against_gazette": false,
+      "notes": "Corrected: an earlier review called this mandatory; the Gazette text of 4A's lead-in shows it is optional. Visual Gazette check of page still pending. DCA FAQ (30 Nov 2026) reportedly confirms voluntary; not yet verified.",
+      "status": "optional_additional_declaration"
     },
     {
       "id": "Rules 2011 r.6(8)",
@@ -218,7 +219,8 @@
           "change": "Sub-rule (8) omitted; the requirement now sits in r.6(4A)(d)"
         }
       ],
-      "verified_against_gazette": true
+      "verified_against_gazette": false,
+      "notes": "Omitted by G.S.R. 826(E). Do not treat as an active mandatory provision. Visual Gazette check pending."
     },
     {
       "id": "Rules 2011 r.7(1)",
@@ -447,8 +449,8 @@
       "rule": "6",
       "subrule": "1(d)",
       "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
-      "ocr_status": "ocr_extracted_needs_visual_check",
-      "verified_against_gazette": false,
+      "ocr_status": "visually_verified_page8",
+      "verified_against_gazette": true,
       "amendments": [],
       "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
       "id": "Rules 2011 r.6(1)(d)",
@@ -456,7 +458,7 @@
       "page": "7-8",
       "text": "(d) The month and year in which the commodity is manufactured or pre-packed or imported shall be mentioned in the package:",
       "provisos": [
-        "Provided that for Packages containing food articles, the provisions of the Prevention of Food Adulteration Act 1954 (37 of 1954) and the rules made thereunder shall apply:",
+        "Provided that for packages containing food articles, the provisions of the Prevention of Food Adulteration Act 1954 (37 of 1954) and the rules made thereunder shall apply:",
         "Provided further that nothing in this sub-clause shall apply in case of packages containing seeds which are labeled and certified under the provisions of the Seeds Act, 1966 (54 of 1966) and the rules made thereunder:",
         "Provided that a manufacturer may indicate the month and year using a rubber stamp without overwriting:",
         "Provided also that for packages containing cosmetics products, the provisions of the Drugs and Cosmetics Rules, 1945 shall apply."
@@ -464,14 +466,14 @@
       "explanations": [
         "Explanation I: The month and the year in which commodity is pre-packed may be expressed either in words, or by numerals indicating the month and the year, or by both."
       ],
-      "notes": "OCR errors noted in neighbouring text only; the cosmetics proviso is OCR-clean. Visual check still recommended for the full (d) provisos."
+      "notes": "Visually checked on scanned page 8. Original 2011 text names the Prevention of Food Adulteration Act 1954, not the Food Safety and Standards Act 2006 (a later source named FSS Act; check any later consolidation before using). The cosmetics proviso (Drugs and Cosmetics Rules 1945) concerns month/year declaration, NOT the veg/non-veg dot."
     },
     {
       "rule": "6",
       "subrule": "1(e)",
       "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
-      "ocr_status": "ocr_extracted_needs_visual_check",
-      "verified_against_gazette": false,
+      "ocr_status": "visually_verified_page8",
+      "verified_against_gazette": true,
       "amendments": [],
       "amendment_note": "No amendment to Rule 6(1)(a) to (g) found in the amendment set checked so far (778(E), 826(E), 128(E), 312(E), 418(E)). Confirm against the 2026 consolidated Rules before final.",
       "id": "Rules 2011 r.6(1)(e)",
@@ -480,7 +482,8 @@
       "text": "(e) the retail sale price of the package;",
       "provisos": [
         "Provided that for packages containing alcoholic beverages or spirituous liquor, the State Excise Laws and the rules made thereunder shall be applicable within the State in which it is manufactured and where the state excise laws and rules made thereunder do not provide for declaration of retail sale price, the provisions of these rules shall apply."
-      ]
+      ],
+      "notes": "Visually checked on page 8. Original 2011 has ONLY the alcoholic beverages / spirituous liquor proviso. The essential-commodity (Essential Commodities Act) proviso is NOT in this original text; it must come from a later amendment or consolidation, which is not verified yet."
     },
     {
       "rule": "6",
@@ -512,7 +515,7 @@
         "(B) where any packaging material bearing thereon the month in which any commodity was expected to have been pre-packed is not exhausted during that month, such packaging material may be used for pre-packing the concerned commodity produced or manufactured during the next succeeding month and not thereafter, but the Central Government may, if satisfied that such packaging material could not be exhausted during the period aforesaid by reason of any circumstance beyond the control of the manufacturer or packer, extend the time during which such packaging material may be used, and where any such packaging material is exhausted before the expiry of the month indicated thereon, the packaging material intended to be used during the next succeeding month may be used for pre-packing the concerned commodity: Provided that the said provision shall not apply to packages containing food products, where the 'Best before' or 'Use before' period is ninety days or less from the date of manufacture or packing.'",
         "(C) no declaration as to the retail sale price shall be required to be made on: (i) any package containing bidi; (ii) any domestic liquefied petroleum gas cylinder of which the price is covered under the Administrative Price Mechanism of the Government."
       ],
-      "notes": "Proviso (B) end checked visually on page 9; OCR 'Sanitary' error corrected to 'packing'. Rest of (g) still OCR-only."
+      "notes": "Proviso (B) end checked visually on page 9; OCR 'Sanitary' error corrected to 'packing'. Rest of (g) still OCR-only. Provisos (A) and (C) still to be visually checked."
     }
   ],
   "ocr_flags": [
