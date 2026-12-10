@@ -632,6 +632,15 @@
       ],
       "page": "19 (printed 55)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.15",
+      "rule": "15",
+      "subrule": null,
+      "heading": "Declaration with regard to dimensions and weight to be made on packages in certain cases",
+      "text": "Where the dimensions and weight, or combination thereof, of a commodity has or have a relationship to the price of that commodity, the declaration of quantity on the package containing such commodity, shall also include a declaration as to such dimensions, weight or combination.",
+      "page": "19-20 (printed 55-56)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
