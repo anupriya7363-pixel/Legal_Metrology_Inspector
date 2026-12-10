@@ -641,6 +641,30 @@
       "text": "Where the dimensions and weight, or combination thereof, of a commodity has or have a relationship to the price of that commodity, the declaration of quantity on the package containing such commodity, shall also include a declaration as to such dimensions, weight or combination.",
       "page": "19-20 (printed 55-56)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.16",
+      "rule": "16",
+      "subrule": null,
+      "heading": "Declarations with regard to the number of usable sheets to be stated",
+      "text": "In the case of a package containing sheets like aluminum foil, facial tissues, waxed paper, toilet paper or any other type of sheet, the declaration of quantity on the package shall also include a statement as to the number of usable sheets contained in the package and the dimensions of each such sheet.",
+      "page": "20 (printed 56)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.17",
+      "rule": "17",
+      "subrule": null,
+      "heading": "Declarations with regard to the dimensions of container type commodities",
+      "text": "The commodities shall be expressed as bags, boxes, cups, pans or the like designed and sold in retail trade for being used as containers for other materials or objects and shall be labeled with the declaration of quantity as follows.--",
+      "items": [
+        "(i) for bag-type commodities, the number of bags which the package may contain, followed by linear dimensions of the bags, whether packaged in a perforated roll or otherwise;",
+        "(ii) for square, oblong, rectangular or similarly shaped containers, the number of containers which the package may contain, followed by length, width, and if required, depth of the container.",
+        "(iii) for circular or generally round-shaped containers, not being cups or the like the number of commodities contained therein followed by diameter and, if necessary, depth of the container.",
+        "(iv) When the use of a container is related by label references, the standard weight or measure, to the capability of the container to hold a specific quantity of commodity or a class of commodities such references shall be included in the declaration of quantity."
+      ],
+      "page": "20-21 (printed 56-57)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
