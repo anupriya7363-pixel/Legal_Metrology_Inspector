@@ -1591,6 +1591,19 @@
       "heading": "Provisos (A), (B) and (C) to Rule 6(1)(g): month and year, packaging material, retail sale price",
       "page": "44-45",
       "text": "Provided that --\n(A) no declaration as to the month and year in which the commodity is manufactured or pre-packed shall be required to be made on--\n(i) any package containing bidi or incense sticks;\n(ii) any domestic liquefied petroleum gas cylinder of 14.2kg or 5kg, bottled and marketed by a public sector undertaking;\n(B) where any packaging material bearing thereon the month in which any commodity was expected to have been pre-packed is not exhausted during that month, such packaging material may be used for pre-packing the concerned commodity produced or manufactured during the next succeeding month and not there after, but the Central Government may, if it is satisfied that such packaging material could not be exhausted during the period aforesaid by reason of any circumstance beyond the control of the manufacturer or packer as the case may be extend the time during which such packaging material may be used, and, where any such packaging material is exhausted before the expiry of the month indicated thereon, the packaging material intended to be used during the next succeeding month may be used for pre-packing the concerned commodity:\nProvided that the said provision shall not apply to the packages containing food products, where the 'Best before or Use before' period is ninety days or less from the date of manufacture or packing.'\n(C) no declaration as to the retail sale price shall be required to be made on\n(i) any package containing bidi;\n(ii) any domestic liquefied petroleum gas cylinder of which the price is covered under the Administrative Price Mechanism of the Government."
+    },
+    {
+      "rule": "Seventh Schedule",
+      "subrule": "Form A",
+      "source": "Original 2011 Rules, printed page 82 (PDF page 46), visually verified",
+      "ocr_status": "visually_verified",
+      "verified_against_gazette": true,
+      "amendments": [],
+      "amendment_note": "Form field layout only. Sample-entry values in the Weight Checking Data row ('1', '200') are not clearly form text and are excluded. Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 Seventh Schedule Form A",
+      "heading": "Seventh Schedule, Form A: Weight Checking - Data Sheet",
+      "page": "82",
+      "text": "THE SEVENTH SCHEDULE\nForm A\nWeight Checking - Data Sheet\nA. Particulars of Package: Name of Manufacturer / Packer; Address; Price; Month; Year\nB. Commodity Classification: Lot Size; Sample Size; Schedule First / Second; Class A / B; Maximum permissible error in percentage\nC. Sample No.; Gross Weight; Tare Weight; Net Weight / error; Remarks\nWeight Checking Data\nD. Results: Declared Wt.; Avg. Wt.\nE. General comments with regard to the compliance with the Act and the rules made thereunder\nF. Signature and name of the manufacturer / manufacturer or authorized person; Signature and name of packer authorized by any competent witness; Place; Designation; Name; Time\nNote: If the data sheet runs into more pages than one, each continuation sheet shall bear the signatures specified in Part F."
     }
   ],
   "ocr_flags": [
