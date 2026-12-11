@@ -150,8 +150,8 @@
       "subrule": "1(2)",
       "heading": "Rounding of Table I percentage values",
       "text": "The maximum permissible error specified as percentage shall be rounded off to the nearest one-tenth of a g or ml, for declared quantities less than or equal to 1000 g or ml and to the next whole g or ml for declared quantities above 1000 g or ml.",
-      "verified_against_gazette": false,
-      "notes": "From OCR; text is clean."
+      "verified_against_gazette": true,
+      "notes": "Visually verified against scan PDF page 36. Scan reads 'for a declared quantities' (typo); JSON text keeps the corrected 'for declared quantities'."
     },
     {
       "id": "Rules 2011 First Schedule para 2 Table II",
@@ -183,8 +183,8 @@
           }
         ]
       },
-      "verified_against_gazette": false,
-      "notes": "From OCR; values are legible but confirm from page 37 before marking verified."
+      "verified_against_gazette": true,
+      "notes": "Visually verified against scan PDF page 37."
     },
     {
       "id": "Rules 2011 r.6(4A)(d)",
