@@ -983,6 +983,26 @@
       "text": "An export package shall not be sold in India unless the manufacturer or packer has re-packed or relabeled the commodity in accordance with the provisions contained in Chapter II, and where any export package is sold in India without such re-packing or re-labeling, such package shall be liable to be seized in accordance with the provisions of the Act.",
       "page": "31 (printed 67)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.26",
+      "rule": "26",
+      "subrule": null,
+      "chapter": "V",
+      "heading": "Exemption in respect of certain packages",
+      "text": "Nothing contained in these rules shall apply to any package containing a commodity if-",
+      "items": [
+        "(a) the net weight or measure of the commodity is ten gram or ten millilitre or less, if sold by weight or measure;",
+        "(b) any package containing fast food items packed by restaurant or hotel and the like;",
+        "(c) it contains scheduled formulations and non-scheduled formulations covered under the Drugs (Price Control) Order,1995 made under section 3 of the Essential Commodities Act, 1955 (10 of 1955);",
+        "(d) agricultural form produces in packages of above 50 kg."
+      ],
+      "provisos": [
+        "Provided that the declaration in respect of maximum retail price and net quantity shall be declared on packages containing 10g to 20g or 10ml to 20ml;"
+      ],
+      "notes": "Item (d) reads 'agricultural form produces' as printed in the scan. Possibly a typesetting error for 'agricultural farm produce'. Keep as printed unless the wording is confirmed from another source.",
+      "page": "31-32 (printed 67-68)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
