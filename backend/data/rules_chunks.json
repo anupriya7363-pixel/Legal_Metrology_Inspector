@@ -901,6 +901,38 @@
       "text": "Where, as a result of any test made under this rule, it is found that any package, or any label affixed thereto, does not bear thereon all or any of the declarations required to be made under these rules, it shall be lawful for the Director, Controller or any Legal Metrology Officer to make such enquiries as to the source from which such package was received by the whole sale dealer or the retail dealer as the case may be, as he may think fit.",
       "page": "28 (printed 64)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.22(1)",
+      "rule": "22",
+      "subrule": "1",
+      "heading": "Establishment of maximum permissible error on package",
+      "text": "The maximum permissible error in relation to the commodities shall be such as is indicated in the First Schedule.",
+      "page": "29 (printed 65)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.22(2)",
+      "rule": "22",
+      "subrule": "2",
+      "heading": "Causes of variation in quantity to be considered while establishing maximum permissible error",
+      "text": "While establishing the maximum permissible error in relation to the net quantity of commodities contained in packages, due account shall be taken of the following causes which may lead to variation in quantity, namely:-",
+      "items": [
+        "(a) variations caused by unavoidable deviation in weighing, measuring or counting the contents of individual packages that may occur in good packaging practice;",
+        "(b) variations caused by the ordinary and customary exposure to conditions, such as, climate, transport, storage or the like that normally occur in good distribution practice after the commodity is introduced in trade or commerce; and",
+        "(c) variations due to the nature of packaging material or container."
+      ],
+      "page": "29 (printed 65)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.22(3)",
+      "rule": "22",
+      "subrule": "3",
+      "heading": "Determination of commodities permitted to be qualified by 'when packed'",
+      "text": "The Director or Controller or the Legal Metrology officer shall determine, or cause to be determined, in relation to any commodity, the declaration in respect of the net quantity of which is permitted to be qualified by the words 'when packed'; the reasonable variations which may take place by reason of the environmental conditions.",
+      "page": "29 (printed 65)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
