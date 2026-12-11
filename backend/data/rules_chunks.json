@@ -1488,6 +1488,40 @@
       "notes": "Visually verified against scan PDF pages 39-40 (printed 75-76). Mode values checked by count: 3 values on page 39 (rows 1-3), 16 on page 40 top (rows 4-19), 7 on page 40 bottom (rows 20-26). Rows 7-8 confirmed as Number or weight. Row 19 punctuation cleaned up from the scan.",
       "page": "39-40 (printed 75-76)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 Fifth Schedule",
+      "rule": "Fifth Schedule",
+      "subrule": null,
+      "heading": "Manner of selection of sample packages (See Rule 19)",
+      "text": "For determination of the net quantity for any commodity contained in a package, the sample size shall be such as is specified in the corresponding entry column 2 of the Table below against the lot size specified in Column 1 of the said Table.",
+      "table": {
+        "columns": [
+          "Lot Size",
+          "Sample Size"
+        ],
+        "rows": [
+          {
+            "lot_size": "Less than 4000",
+            "sample_size": "32"
+          },
+          {
+            "lot_size": "More than 4000",
+            "sample_size": "80"
+          }
+        ]
+      },
+      "paragraphs": [
+        "2. The sample shall be selected at random in accordance with the manner specified in paragraphs 3 and 4.",
+        "3. Where, for the determination of the net quantity of any commodity contained in a package it is necessary to take samples of packages stored by the manufacture or packer in a ware house, go-down or at any other place, the sample shall be selected at random, from ever lot of packages and shall be picked out from the top, bottom, center, right, left, front and rear of the stocks so that the samples may adequately represent the packages in the lot.",
+        "4. Where, for the determination of the net quantity of any commodity contained in a package it is necessary to take samples form the place where the package is being filled such samples shall be selected from among the package which have already been filled, or in the alternatively, the requisite number of empty containers may be taken over and each of them shall be adequately marked for proper identification and the tare weight of each container shall be accurately noted and thereafter the marked containers shall be introduced at random in the packing process so that, after the packages are filled in may be possible to determine the net quantity."
+      ],
+      "explanations": [
+        "Explanation: In this schedule 'Sample size' means the umber of packages to be selected as sample."
+      ],
+      "notes": "Printed text kept as in the scan, including typos 'ever lot', 'samples form', 'in the alternatively', and 'umber'. Lot size table has no row for exactly 4000 in the scan.",
+      "page": "40-41 (printed 76-77)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
