@@ -1340,6 +1340,154 @@
       "notes": "Complete: rows 1 to 19 visually verified (scan PDF pages 37-39, printed 73-75). Third Schedule starts on page 39.",
       "page": "37-39 (printed 73-75)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 Third Schedule",
+      "rule": "Third Schedule",
+      "subrule": null,
+      "heading": "Declaration of quantity in relation to commodities (sold by weight or volume) which may be qualified by the words 'When packed' (See rule 11(4))",
+      "table": {
+        "columns": [
+          "Sl. No.",
+          "Commodity",
+          "Mode of declaration"
+        ],
+        "rows": [
+          {
+            "sl": "1",
+            "commodity": "Aerosol Products",
+            "mode": "Weight"
+          },
+          {
+            "sl": "2",
+            "commodity": "Acids in liquid form",
+            "mode": "Weight or volume"
+          },
+          {
+            "sl": "3",
+            "commodity": "Compressed or liquefied gas (but not liquefied petroleum gas)",
+            "mode": "Weight and equivalent volume at stated temperature and pressure"
+          },
+          {
+            "sl": "4",
+            "commodity": "Curd",
+            "mode": "Weight"
+          },
+          {
+            "sl": "5",
+            "commodity": "Electric Cables",
+            "mode": "Length or weight"
+          },
+          {
+            "sl": "6",
+            "commodity": "Electric wire",
+            "mode": "Length or weight"
+          },
+          {
+            "sl": "7",
+            "commodity": "Fencing wire",
+            "mode": "Number or weight"
+          },
+          {
+            "sl": "8",
+            "commodity": "Fruits, all kinds",
+            "mode": "Number or weight"
+          },
+          {
+            "sl": "9",
+            "commodity": "Furnace oil",
+            "mode": "Weight or volume"
+          },
+          {
+            "sl": "10",
+            "commodity": "Non edible vegetable oil",
+            "mode": "Weight or volume"
+          },
+          {
+            "sl": "11",
+            "commodity": "Edible oil, Vanaspati, ghee and butter oil",
+            "mode": "Weight or volume"
+          },
+          {
+            "sl": "12",
+            "commodity": "Heavy residual fuel oil",
+            "mode": "Weight"
+          },
+          {
+            "sl": "13",
+            "commodity": "Industrial diesel fuel",
+            "mode": "Volume"
+          },
+          {
+            "sl": "14",
+            "commodity": "Honey, malt-extract, golden syrup treacle",
+            "mode": "Weight"
+          },
+          {
+            "sl": "15",
+            "commodity": "Ice cream and other similar frozen products",
+            "mode": "Volume"
+          },
+          {
+            "sl": "16",
+            "commodity": "Liquid chemicals",
+            "mode": "Weight or volume"
+          },
+          {
+            "sl": "17",
+            "commodity": "Liquefied petroleum gas",
+            "mode": "Weight"
+          },
+          {
+            "sl": "18",
+            "commodity": "Nails, wood screws",
+            "mode": "Number or weight"
+          },
+          {
+            "sl": "19",
+            "commodity": "Paints (other than paste paint or solid paint), varnish, varnish stains, enamels",
+            "mode": "Volume"
+          },
+          {
+            "sl": "20",
+            "commodity": "Paste paint, solid paint",
+            "mode": "Weight"
+          },
+          {
+            "sl": "21",
+            "commodity": "Rasgulla, Gulabjamun and other sweet preparations",
+            "mode": "Weight"
+          },
+          {
+            "sl": "22",
+            "commodity": "Ready-made garments",
+            "mode": "Number"
+          },
+          {
+            "sl": "23",
+            "commodity": "Sauces, all kinds",
+            "mode": "Weight"
+          },
+          {
+            "sl": "24",
+            "commodity": "Tyres and tubes",
+            "mode": "Number"
+          },
+          {
+            "sl": "25",
+            "commodity": "Yarn",
+            "mode": "Weight or length of yarn"
+          },
+          {
+            "sl": "26",
+            "commodity": "Cosmetics including creams, shampoo, lotions and perfumes",
+            "mode": "Weight or measure"
+          }
+        ]
+      },
+      "notes": "Rows 1 to 6 and 9 to 26 read from scan PDF pages 39-40 (printed 75-76). Rows 7 and 8 (Fencing wire, Fruits) have the mode column alignment unclear in the scan. Confirm at higher zoom before marking verified. Row 19 punctuation cleaned up from the scan.",
+      "page": "39-40 (printed 75-76)",
+      "verified_against_gazette": false
     }
   ],
   "ocr_flags": [
