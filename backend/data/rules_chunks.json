@@ -955,6 +955,34 @@
       "text": "If the seized packages contain any commodity which is subject to speedy or natural decay, the Director or Controller or the Legal Metrology officer shall dispose of the commodity in accordance with the rules made under the Act.",
       "page": "30 (printed 66)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.24",
+      "rule": "24",
+      "subrule": null,
+      "chapter": "III",
+      "heading": "Declarations applicable to be made on every wholesale package",
+      "text": "Every wholesale package shall bear thereon a legible, definite, plain and conspicuous declaration as to -",
+      "items": [
+        "(a) The name and address of the manufacturer or importer or where the manufacturer or importer is not the packer, of the packer;",
+        "(b) the identity of the commodity contained in the package; and",
+        "(c) the total number of retail package contained in such wholesale package or the net quantity in terms of standard units of weights, measures or number of the commodity contained in wholesale package;"
+      ],
+      "provisos": [
+        "Provided that nothing in this rule shall apply in relation to a wholesale package if a declaration similar to the declarations specified in this rule, is required to be made on such wholesale packages by or under any other law for the time being in force."
+      ],
+      "page": "30-31 (printed 66-67)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.25",
+      "rule": "25",
+      "subrule": null,
+      "chapter": "IV",
+      "heading": "Restrictions on sale of export packages in India",
+      "text": "An export package shall not be sold in India unless the manufacturer or packer has re-packed or relabeled the commodity in accordance with the provisions contained in Chapter II, and where any export package is sold in India without such re-packing or re-labeling, such package shall be liable to be seized in accordance with the provisions of the Act.",
+      "page": "31 (printed 67)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
