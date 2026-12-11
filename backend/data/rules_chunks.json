@@ -933,6 +933,28 @@
       "text": "The Director or Controller or the Legal Metrology officer shall determine, or cause to be determined, in relation to any commodity, the declaration in respect of the net quantity of which is permitted to be qualified by the words 'when packed'; the reasonable variations which may take place by reason of the environmental conditions.",
       "page": "29 (printed 65)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.23(1)",
+      "rule": "23",
+      "subrule": "1",
+      "heading": "Deceptive packages to be repacked or in default to be seized",
+      "text": "If, on the determination of the quantity contained in the sample packages, the Director or Controller or the Legal Metrology officer finds that the quantity contained in the package agrees with the declaration of the quantity made on the package or label thereon but the package is a deceptive package, he shall require the manufacturer or the packer, as the case may be, to repack and re-label such package and in the event of the omission or failure on the part of the manufacturer or the packer, as the case may be, to repack or re-label such deceptive package, in accordance with the standards established by or under these rules, seize them, take appropriate punitive action in accordance with the Act and take adequate steps for the safe custody of such packages until they are produced in a court as evidence.",
+      "explanations": [
+        "Explanation: For the purpose of this rule, 'deceptive package' means a package which is so designed as to deliberately given to the consumer an exaggerated or misleading impression as to the quantity of the commodity contained therein, except where bigger dimensions of the package can be justified by the manufacturer or the packer, as the case may be, on the ground that such dimensions are necessary for giving protection to the commodity contained in such package or for meeting the requirements of the machine used for filling such package."
+      ],
+      "notes": "Explanation wording copied as printed in the scan, including 'deliberately given'.",
+      "page": "29-30 (printed 65-66)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.23(2)",
+      "rule": "23",
+      "subrule": "2",
+      "heading": "Disposal of perishable commodity in seized packages",
+      "text": "If the seized packages contain any commodity which is subject to speedy or natural decay, the Director or Controller or the Legal Metrology officer shall dispose of the commodity in accordance with the rules made under the Act.",
+      "page": "30 (printed 66)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
