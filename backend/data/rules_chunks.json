@@ -1229,7 +1229,7 @@
       "verified_against_gazette": true
     },
     {
-      "id": "Rules 2011 Second Schedule (rows 1-16)",
+      "id": "Rules 2011 Second Schedule",
       "rule": "Second Schedule",
       "subrule": null,
       "heading": "Commodities to be packed in specified quantities (See rule 5)",
@@ -1319,11 +1319,26 @@
             "sl": "16",
             "commodity": "Aerated soft drinks, non-alcoholic beverages",
             "quantities": "65 ml (fruit based drinks only), 100 ml, 125ml (fruit based drinks only), 150 ml, 200 ml, 250 ml, 300 ml, 330ml (in cans only), 500 ml, 750 ml, 1 litre, 1.5 litre, 2 litre, 3 litre, 4 litre and 5 litre."
+          },
+          {
+            "sl": "17",
+            "commodity": "Mineral water and drinking water",
+            "quantities": "100 ml, 150 ml, 200 ml, 250 ml, 300 ml, 500 ml, 750 ml, 1 litre, 1.5 litre, 2 litre, 3 litre, 4 litre and 5 litre."
+          },
+          {
+            "sl": "18",
+            "commodity": "Cement in bags",
+            "quantities": "1 kg, 2 kg, 5 kg, 10 kg, 20 kg, 25 kg, 40 kg (for White cement only) and 50 kg."
+          },
+          {
+            "sl": "19",
+            "commodity": "Paint varnish etc.",
+            "quantities": "(a) Paint (other than paste paint or solid paint) varnish, varnish stains, enamels: 50 ml, 100 ml, 200 ml, 500 ml, 1 litre, 2 litre, 3 litre, 4 litre, 5 litre and thereafter in multiples of 5 litre. (b) Paste paint and solid paint: 500g, 1 kg, 1.5 kg, 2 kg, 3 kg, 5 kg, 7kg and thereafter multiple of 5 kg. (c) Base paint: 450 ml, 500 ml, 900 ml, 925 ml, 950 ml, 975 ml, 1 litre, 3.6 litre, 3.7 litre, 3.8 litre, 3.9 litre and 4 litre and no restriction above 4 litre."
           }
         ]
       },
-      "notes": "Partial: rows 1 to 16 visually verified (scan PDF pages 37-38, printed 73-74). Row 17 onwards is on page 39 and is pending. Quantities copied as printed, including scan typos such as '125g 250g'.",
-      "page": "37-38 (printed 73-74)",
+      "notes": "Complete: rows 1 to 19 visually verified (scan PDF pages 37-39, printed 73-75). Third Schedule starts on page 39.",
+      "page": "37-39 (printed 73-75)",
       "verified_against_gazette": true
     }
   ],
