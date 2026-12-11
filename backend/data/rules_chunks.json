@@ -1522,6 +1522,23 @@
       "notes": "Printed text kept as in the scan, including typos 'ever lot', 'samples form', 'in the alternatively', and 'umber'. Lot size table has no row for exactly 4000 in the scan.",
       "page": "40-41 (printed 76-77)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 Sixth Schedule Part I",
+      "rule": "Sixth Schedule",
+      "subrule": null,
+      "heading": "Determination of the net quantity of commodities contained in packages - Part I Equipment (See Rule 19)",
+      "paragraphs": [
+        "1. Equipments required- (1) The Director, Controller or any Legal Metrology Officer authorized by or under the Act, to determine the net quantity; of commodity contained in any package, shall be provided by the concerned Government with adequate equipments and facilities to carry out his work to the required degree of accuracy in an Expedient and efficient manner.",
+        "1. (2) The equipments, referred to in sub-paragraph (1), shall ordinarily consist of working standard weights and balances, or any other weight or measure declared by the Director to be suitable for determining the net quantity contained in the concerned package.",
+        "1. (3) The Director, Controller or any Legal Metrology Officer shall, before determining the net quantity contained in any package, ensure that the working standards and other equipments are functioning properly.",
+        "2. Working standards to be ordinarily used.- (1) Ordinarily, working standards and other weights and measures, duly verified shall be used for determining the net quantities contained in packages and the errors, if any, in relation to the net quantity declared on the package. Provided that, where it is necessary to use the weights and measures, owned or controlled by the manufacturer, packer or wholesale dealer as the case may be such weights and measures, shall be used unless the maximum permissible error of such weights and measures is twenty per cent or less of the maximum error permitted in relation to the net quantity of the commodity contained in the packages.",
+        "2. (2) It shall be the duty of every manufacturer, packer or wholesale dealer to render such assistance the Director, Controller or any Legal Metrology Officer as the Director or other authorized person may require in order carrying out his duties expeditiously and efficiently.",
+        "2. (3) Where any weight, measure or other equipment, owned or controlled by the manufacturer, packer or wholesale dealer is used by the Director, Controller or any Legal Metrology Officer for the determination or the net quantity contained in any package, such weight, measure or other equipment shall not be released by the Director or other authorized person until his work is completed."
+      ],
+      "notes": "Part I of the Sixth Schedule only (paragraphs 1 and 2). Part II starts at paragraph 3 on scan page 42 bottom and continues to about page 46-47. Printed text kept as in the scan, including typos 'Expedient', 'of commodity', 'in order carrying out', and 'for the determination or the net quantity'.",
+      "page": "41-42 (printed 77-78)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
