@@ -1059,6 +1059,86 @@
       ],
       "page": "33 (printed 69)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.28(1)",
+      "rule": "28",
+      "subrule": "1",
+      "chapter": "VI",
+      "heading": "Registration of shorter address permissible",
+      "text": "It shall be lawful for any manufacturer or packer to make an application to the Director or the Controller for the registration of a shorter address, in addition to the complete address referred to in sub-rule (2) of rule 27.",
+      "page": "33 (printed 69)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.28(2)",
+      "rule": "28",
+      "subrule": "2",
+      "chapter": "VI",
+      "heading": "Conditions for registering shorter address",
+      "text": "The Director or the Controller may, if he is satisfied after inquiry that the shorter address is sufficient to enable the consumer or any other person to identify the manufacturer or the packer, register such shorter address.",
+      "page": "33 (printed 69)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.28(3)",
+      "rule": "28",
+      "subrule": "3",
+      "chapter": "VI",
+      "heading": "Use of registered shorter address on label",
+      "text": "Where a shorter address is registered by the Director or the Controller, it shall be lawful for the manufacturer or packer to state such shorter address on the label of each commodity pre-packed by him or it.",
+      "page": "33-34 (printed 69-70)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.29(1)",
+      "rule": "29",
+      "subrule": "1",
+      "chapter": "VI",
+      "heading": "Registration of manufacturers and packers, etc.",
+      "text": "The Director or the Controller shall enter in a register, to be maintained by him for the purpose, the name and complete address of each manufacturer or packer by whom application for such registration has been made to him under rule 27.",
+      "page": "34 (printed 70)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.29(2)",
+      "rule": "29",
+      "subrule": "2",
+      "chapter": "VI",
+      "heading": "Public inspection of register",
+      "text": "The register referred to in sub-rule (1) shall be open to the inspection of the public without payment of any fee.",
+      "page": "34 (printed 70)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.30",
+      "rule": "30",
+      "subrule": null,
+      "chapter": "VI",
+      "heading": "Compilation of lists of manufacturers or packers and their circulation",
+      "text": "The Director/ Controller shall compile a State-wise list of the manufacturers and packers registered by him under rule 29 and shall circulate such list to the Controller of the concerned State to enable the Controller to take, or cause to be taken, samples at the premises of the manufacturer or, where the manufacturer is not the packer, of the packer.",
+      "page": "34 (printed 70)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.31(1)",
+      "rule": "31",
+      "subrule": "1",
+      "chapter": "VII",
+      "heading": "Advertisement mentioning retail sale price to contain net quantity",
+      "text": "Any advertisement mentioning the retail sale price of the pre-packaged commodity shall contain a declaration as to the net quantity or number of the commodity contained in the package.",
+      "page": "34 (printed 70)",
+      "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 r.31(2)",
+      "rule": "31",
+      "subrule": "2",
+      "chapter": "VII",
+      "heading": "Font size of net quantity in advertisement",
+      "text": "The font size of the net quantity in the advertisement shall be same as that of retail sale price.",
+      "page": "34 (printed 70)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
