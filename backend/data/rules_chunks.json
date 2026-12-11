@@ -404,7 +404,7 @@
     {
       "rule": "6",
       "subrule": "1(a)",
-      "source": "Original 2011 Rules, scanned pages 7 to 9 (OCR)",
+      "source": "Original 2011 Rules, printed pages 42 and 43 (PDF pages 6 and 7), visually verified",
       "ocr_status": "ocr_extracted_needs_visual_check",
       "verified_against_gazette": true,
       "amendments": [],
@@ -1539,6 +1539,32 @@
       "notes": "Part I of the Sixth Schedule only (paragraphs 1 and 2). Part II starts at paragraph 3 on scan page 42 bottom and continues to about page 46-47. Printed text kept as in the scan, including typos 'Expedient', 'of commodity', 'in order carrying out', and 'for the determination or the net quantity'.",
       "page": "41-42 (printed 77-78)",
       "verified_against_gazette": true
+    },
+    {
+      "rule": "6",
+      "subrule": "1(d) provisos",
+      "source": "Original 2011 Rules, printed page 44 (PDF page 8), visually verified",
+      "ocr_status": "visually_verified",
+      "verified_against_gazette": true,
+      "amendments": [],
+      "amendment_note": "Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(d) provisos",
+      "heading": "Provisos to Rule 6(1)(d): month and year",
+      "page": "44",
+      "text": "Provided that for packages containing food articles, the provisions of the Prevention of Food Adulteration Act 1954 (37 of 1954) and the rules made there under shall apply:\nProvided further that nothing in this sub-clause shall apply in case of packages containing seeds which are labeled and certified under the provisions of the Seeds Act, 1966 (54 of 1966) and the rules made there under:\nProvided that a manufacturer may indicate the month and year using a rubber stamp without overwriting:\nProvided also that for packages containing cosmetics products, the provisions of the Drugs and Cosmetics Rules, 1945 shall apply."
+    },
+    {
+      "rule": "6",
+      "subrule": "1(e) proviso",
+      "source": "Original 2011 Rules, printed page 44 (PDF page 8), visually verified",
+      "ocr_status": "visually_verified",
+      "verified_against_gazette": true,
+      "amendments": [],
+      "amendment_note": "Confirm against the 2026 consolidated Rules before final.",
+      "id": "Rules 2011 r.6(1)(e) proviso",
+      "heading": "Proviso to Rule 6(1)(e): alcoholic beverages",
+      "page": "44",
+      "text": "Provided that for packages containing alcoholic beverages or spirituous liquor, the State Excise Laws and the rules made there under shall be applicable within the State in which it is manufactured and where the state excise laws and rules made there under do not provide for declaration of retail sale price, the provisions of these rules shall apply."
     }
   ],
   "ocr_flags": [
