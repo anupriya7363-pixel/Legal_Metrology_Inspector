@@ -1227,6 +1227,104 @@
       "text": "Any appeal preferred to the Central Government or as the case may be the State Government under the said rules and pending shall be deemed to have been made under the corresponding provisions of these rules.",
       "page": "36 (printed 72)",
       "verified_against_gazette": true
+    },
+    {
+      "id": "Rules 2011 Second Schedule (rows 1-16)",
+      "rule": "Second Schedule",
+      "subrule": null,
+      "heading": "Commodities to be packed in specified quantities (See rule 5)",
+      "table": {
+        "columns": [
+          "Sl. No.",
+          "Commodity",
+          "Specified quantities"
+        ],
+        "rows": [
+          {
+            "sl": "1",
+            "commodity": "Baby food",
+            "quantities": "100g, 200g, 300g, 400g, 500g, 600g, 700 g, 800 g, 900g, 1 kg, 2kg, 5 kg and 10 kg."
+          },
+          {
+            "sl": "2",
+            "commodity": "Weaning food",
+            "quantities": "100g, 200g, 300g, 400g, 500g, 600g, 700g, 800g, 900g, 1 kg, 2 kg, 5 kg and 10 kg."
+          },
+          {
+            "sl": "3",
+            "commodity": "Biscuits",
+            "quantities": "25g, 50g, 75g, 100g, 150g, 200g, 250g, 300g and thereafter in multiples of 100g up to 1 kg."
+          },
+          {
+            "sl": "4",
+            "commodity": "Bread including brown bread but excluding bun",
+            "quantities": "100g and there after in of multiples 100g."
+          },
+          {
+            "sl": "5",
+            "commodity": "Un-canned packages of butter and margarine",
+            "quantities": "25 g, 50 g, 100 g, 200 g, 500 g, 1 kg, 2 kg, 5 kg, and thereafter in multiples of 5 kg."
+          },
+          {
+            "sl": "6",
+            "commodity": "Cereals and Pulses",
+            "quantities": "100g, 200g, 500g, 1 kg, 2 kg, 5 kg and thereafter multiples of 5 kg"
+          },
+          {
+            "sl": "7",
+            "commodity": "Coffee",
+            "quantities": "25g, 50g, 100g, 200g, 250g, 500g, 1kg and thereafter in multiples of 1kg."
+          },
+          {
+            "sl": "8",
+            "commodity": "Tea",
+            "quantities": "25g, 50g, 100g, 125g 250g, 500g, 1kg and thereafter in multiples of 1kg."
+          },
+          {
+            "sl": "9",
+            "commodity": "Materials which may be constituted or reconstituted as beverages",
+            "quantities": "25 g, 50 g, 100 g, 125g, 200 g, 500 g, 1 kg and thereafter in multiples of 1 kg."
+          },
+          {
+            "sl": "10",
+            "commodity": "Edible Oils Vanaspati, ghee, butter oil",
+            "quantities": "50 g, 100 g, 200 g, 500 g, 1 kg, 2 kg, 3 kg, 5 kg and thereafter in multiples of 5 kg. If net quantity is declared by volume the same number in milliliters or liters, as the case may be. If the net quantity is declared by volume, then the equivalent quantity in terms of mass to be declared in brackets in same size of letters/ numerals"
+          },
+          {
+            "sl": "11",
+            "commodity": "Milk Powder",
+            "quantities": "Below 50g no restriction, 50 g, 100g, 200g, 500 g, 1 kg and thereafter in multiples of 500 g."
+          },
+          {
+            "sl": "12",
+            "commodity": "Non-soapy detergents (powder)",
+            "quantities": "Below 50 g no restriction, 50g, 100g, 200g, 500g, 700g, 1kg, 1.5 kg, 2 kg and thereafter, in multiples of 1 kg."
+          },
+          {
+            "sl": "13",
+            "commodity": "Rice (powdered), flour, atta, rawa and suji",
+            "quantities": "100g, 200g, 500g, 1kg, 2kg, 5 kg and thereafter in multiples of 5 kg."
+          },
+          {
+            "sl": "14",
+            "commodity": "Salt",
+            "quantities": "Below 50g in multiples of 10g, 50g, 100g, 200g, 500g, 750g, 1 kg, 2 kg, 5 kg and thereafter in multiples of 5 kg."
+          },
+          {
+            "sl": "15",
+            "commodity": "Soaps",
+            "quantities": "(a) Laundry Soap: 50g, 75g, 100g, and thereafter in multiples of 50g. (b) Non-soapy detergent cakes/ bars: 50g, 75g, 100g, 125g, 150g, 200g, 250g, 300g and thereafter in multiples of 100g. (c) Toilet Soap including all kinds of bath soap (cakes): 25g, 50g, 75g, 100g, 125g, 150g and thereafter in multiples of 50g."
+          },
+          {
+            "sl": "16",
+            "commodity": "Aerated soft drinks, non-alcoholic beverages",
+            "quantities": "65 ml (fruit based drinks only), 100 ml, 125ml (fruit based drinks only), 150 ml, 200 ml, 250 ml, 300 ml, 330ml (in cans only), 500 ml, 750 ml, 1 litre, 1.5 litre, 2 litre, 3 litre, 4 litre and 5 litre."
+          }
+        ]
+      },
+      "notes": "Partial: rows 1 to 16 visually verified (scan PDF pages 37-38, printed 73-74). Row 17 onwards is on page 39 and is pending. Quantities copied as printed, including scan typos such as '125g 250g'.",
+      "page": "37-38 (printed 73-74)",
+      "verified_against_gazette": true
     }
   ],
   "ocr_flags": [
