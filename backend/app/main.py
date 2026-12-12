@@ -92,3 +92,31 @@ def ask_search(req: SearchRequest):
         "sources": [h["id"] for h in hits],
         "answer": answer_from_chunks(hits, req.question),
     }
+ACT_PATH = Path(__file__).resolve().parents[1] / "data" / "act_chunks.json"
+
+
+def load_act_chunks() -> list[dict]:
+    with open(ACT_PATH, encoding="utf-8") as f:
+        d = json.load(f)
+    return d["chunks"] if isinstance(d, dict) and "chunks" in d else d
+
+
+@app.get("/act")
+def list_act():
+    return [
+        {
+            "id": c["id"],
+            "section": c.get("section"),
+            "verified_against_gazette": c.get("verified_against_gazette"),
+            "effective_status": c.get("effective_status"),
+        }
+        for c in load_act_chunks()
+    ]
+
+
+@app.get("/act/{section}")
+def get_act_section(section: str):
+    hits = [c for c in load_act_chunks() if str(c.get("section")) == section]
+    if not hits:
+        return JSONResponse(status_code=404, content={"detail": "section not found"})
+    return hits
