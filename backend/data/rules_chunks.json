@@ -68,8 +68,8 @@
       "subrule": "(e)",
       "heading": "Definition: Maximum permissible error",
       "text": "'Maximum permissible error', in relation to the quantity contained in an individual package, means an error in deficiency which, subject to the provision of these rules, does not exceed the limits specified in the First Schedule.",
-      "verified_against_gazette": false,
-      "notes": "Definition refers to error in DEFICIENCY. Confirm the wording against the gazette page 1-2 before citing. OCR is clean here."
+      "verified_against_gazette": true,
+      "notes": "Definition refers to error in DEFICIENCY. Confirm the wording against the gazette page 1-2 before citing. OCR is clean here. Verified against Gazette printed page 38 (scan): wording \"in deficiency\" and text match."
     },
     {
       "id": "Rules 2011 First Schedule para 1(1) Table I",
