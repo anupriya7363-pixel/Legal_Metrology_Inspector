@@ -7,11 +7,17 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
-from app.rules_qa import answer_from_rule, answer_from_chunks, search_verified
+
+from app.rules_qa import answer_from_rule, answer_from_chunks, search_verified, search_all
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 app = FastAPI(title="Legal Metrology Inspector API")
+
+RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "rules_chunks.json"
+ACT_PATH = Path(__file__).resolve().parents[1] / "data" / "act_chunks.json"
+
+
 def check_db() -> tuple[bool, str | None]:
     url = os.getenv("DATABASE_URL")
     if not url:
@@ -27,6 +33,17 @@ def check_db() -> tuple[bool, str | None]:
         return False, type(exc).__name__
 
 
+def load_chunks() -> list[dict]:
+    with open(RULES_PATH, encoding="utf-8") as f:
+        return json.load(f)["chunks"]
+
+
+def load_act_chunks() -> list[dict]:
+    with open(ACT_PATH, encoding="utf-8") as f:
+        d = json.load(f)
+    return d["chunks"] if isinstance(d, dict) and "chunks" in d else d
+
+
 @app.get("/health")
 def health():
     ok, err = check_db()
@@ -36,23 +53,13 @@ def health():
         status_code=503,
         content={"status": "degraded", "db": "error", "detail": err},
     )
-import json
-from pathlib import Path
-
-RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "rules_chunks.json"
-
-
-def load_chunks() -> list[dict]:
-    with open(RULES_PATH, encoding="utf-8") as f:
-        return json.load(f)["chunks"]
 
 
 @app.get("/rules")
 def list_rules():
-    chunks = load_chunks()
     return [
         {"id": c["id"], "verified_against_gazette": c.get("verified_against_gazette")}
-        for c in chunks
+        for c in load_chunks()
     ]
 
 
@@ -62,6 +69,7 @@ def get_rule(rule_id: str):
         if c["id"] == rule_id:
             return c
     return JSONResponse(status_code=404, content={"detail": "rule not found"})
+
 
 class AskRequest(BaseModel):
     rule_id: str
@@ -79,26 +87,21 @@ def ask(req: AskRequest):
                 )
             return {"rule_id": req.rule_id, "answer": answer_from_rule(c, req.question)}
     return JSONResponse(status_code=404, content={"detail": "rule not found"})
+
+
 class SearchRequest(BaseModel):
     question: str
 
 
 @app.post("/ask-search")
 def ask_search(req: SearchRequest):
-    hits = search_verified(load_chunks(), req.question)
+    hits = search_all(load_chunks(), load_act_chunks(), req.question)
     if not hits:
         return JSONResponse(status_code=404, content={"detail": "no verified rule matched"})
     return {
         "sources": [h["id"] for h in hits],
         "answer": answer_from_chunks(hits, req.question),
     }
-ACT_PATH = Path(__file__).resolve().parents[1] / "data" / "act_chunks.json"
-
-
-def load_act_chunks() -> list[dict]:
-    with open(ACT_PATH, encoding="utf-8") as f:
-        d = json.load(f)
-    return d["chunks"] if isinstance(d, dict) and "chunks" in d else d
 
 
 @app.get("/act")

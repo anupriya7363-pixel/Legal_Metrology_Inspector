@@ -107,7 +107,7 @@ def search_verified(chunks: list[dict], question: str, k: int = 3) -> list[dict]
     q = _expanded_query(question)
     scored = []
     for c in chunks:
-        if c.get("verified_against_gazette") is not True:
+        if c.get("verified_against_gazette") is not True  and c.get("verified_against_consolidated_act") is not True:
             continue
         head = _tokens(f"{c.get('id', '')} {c.get('heading', '')}")
         body = _tokens(chunk_text(c))
@@ -146,3 +146,6 @@ def answer_from_rule(chunk: dict, question: str) -> str:
 def answer_from_chunks(chunks: list[dict], question: str) -> str:
     context = "\n\n".join(f"[{c['id']}]\n{chunk_text(c)}" for c in chunks)
     return _ask_gemini(context, question)
+def search_all(rules: list[dict], acts: list[dict], question: str, k: int = 4) -> list[dict]:
+    pool = [c for c in acts if c.get("verified_against_consolidated_act") is True] + rules
+    return search_verified(pool, question, k=k)
