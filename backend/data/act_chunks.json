@@ -18,7 +18,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.15(7)",
@@ -34,7 +35,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.25",
@@ -55,7 +57,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.27",
@@ -76,7 +79,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.28",
@@ -97,7 +101,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.29",
@@ -118,7 +123,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.31",
@@ -140,7 +146,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.34",
@@ -161,7 +168,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.35",
@@ -182,14 +190,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.36(1)",
       "section": "36",
       "subsection": "1",
       "heading": "Penalty for selling etc. of non-standard packages (including e-commerce)",
-      "text": "Whoever manufactures, packs, imports, sells, distributes, delivers or otherwise transfers, offers, exposes or possesses for sale, or causes to be sold, distributed, delivered or otherwise transferred, offered, exposed for sale, including through digital modes of sale such as e-commerce platforms, online market places or any other digital or electronic means including electronic service providers facilitating such sales, any pre-packaged commodity which does not conform to the declarations on the package as provided in this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than twenty-five lakh rupees but may extend to fifty lakh rupees. Explanation: 'e-commerce' and 'electronic service provider' have the meanings in clauses (16) and (17) of section 2 of the Consumer Protection Act, 2019.",
+      "text": "(1) Whoever manufactures, packs, imports, sells, distributes, delivers or otherwise transfers, offers, exposes or possesses for sale, or causes to be sold, distributed, delivered or otherwise transferred, offered, exposed for sale, including through digital modes of sale such as e-commerce platforms, online market places or any other digital or electronic means including electronic service providers facilitating such sales, any pre-packaged commodity which does not conform to the declarations on the package as provided in this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than twenty-five lakh rupees but may extend to fifty lakh rupees. Explanation. For the purposes of this sub-section, the expressions \"e-commerce\" and \"electronic service provider\" shall have the same meaning as assigned to them in clauses (16) and (17) of section 2 of the Consumer Protection Act, 2019 (35 of 2019).",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 5 lakh",
@@ -203,7 +212,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.36(2)",
@@ -225,7 +235,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.48(6)",
@@ -242,7 +253,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.50(1)",
@@ -259,7 +271,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.26",
@@ -281,7 +294,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.30",
@@ -303,14 +317,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.32",
       "section": "32",
       "subsection": null,
       "heading": "Penalty for failure to get model approved",
-      "text": "Whoever fails or omits to submit model of any weight or measure for approval shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than ten lakh rupees but may extend to twenty lakh rupees.",
+      "text": "Whoever fails or omits to submit model of any weight or measure for approval, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than ten lakh rupees but may extend to twenty lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 5 lakh",
@@ -324,14 +339,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.37(1)",
       "section": "37",
       "subsection": "1",
       "heading": "Penalty for contravention by Government approved Test Centre",
-      "text": "Where any Government approved Test Centre contravenes any provisions of this Act or rules, or conditions of licence/registration, it shall be liable to penalty which may extend to one lakh rupees.",
+      "text": "(1) Where any Government approved Test Centre contravenes any of the provisions of this Act or the rules made thereunder, or the conditions of the licence, it shall be liable to penalty which may extend to one lakh rupees.",
       "penalty_summary": {
         "first": "up to Rs 1 lakh (penalty, not fine)"
       },
@@ -344,7 +360,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.38",
@@ -365,7 +382,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.39",
@@ -386,14 +404,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.41(1)",
       "section": "41",
       "subsection": "1",
       "heading": "Penalty for giving false information",
-      "text": "Whoever gives any information to the Director, the Controller or any legal metrology officer, which he knows or has reason to believe to be false, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
+      "text": "(1) Whoever gives any information to the Director, the Controller or any legal metrology officer, which he may require or ask for in the course of his duty, and which such person either knows or has reason to believe to be false, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 5,000",
@@ -407,14 +426,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.41(2)",
       "section": "41",
       "subsection": "2",
       "heading": "Penalty for false return or record",
-      "text": "Whoever, being required so to do, submits a return or maintains any record or register which is false in material particulars shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
+      "text": "(2) Whoever, being required by or under this Act so to do, submits a return or maintains any record or register which is false in material particulars, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 5,000",
@@ -428,14 +448,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.45",
       "section": "45",
       "subsection": null,
       "heading": "Penalty for manufacture of weight and measure without registration",
-      "text": "Word 'licence' replaced by 'registration'. Whoever, being required to obtain registration under this Act, manufactures without valid registration any weight or measure shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
+      "text": "Whoever, being required to obtain a registration under this Act or the rules made thereunder, manufactures, without being in possession of a valid registration, any weight or measure, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 20,000",
@@ -449,14 +470,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.46",
       "section": "46",
       "subsection": null,
       "heading": "Penalty for repair, sale, etc. without registration",
-      "text": "Word 'licence' replaced by 'registration'. Whoever repairs or sells or possesses for repair or sale any weight or measure without valid registration shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
+      "text": "Whoever, being required to obtain a registration under this Act or the rules made thereunder repairs or sells or offers, exposes or possesses for repair or sale, any weight or measure, without being in possession of a valid registration, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 5,000",
@@ -470,14 +492,15 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.47",
       "section": "47",
       "subsection": null,
       "heading": "Penalty for tampering with registration certificate",
-      "text": "Whoever alters or tampers with any registration certificate issued or renewed under this Act, otherwise than as authorised by the Controller, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
+      "text": "Whoever alters or otherwise tampers, with any registration certificate issued or renewed under this Act or rules made thereunder, otherwise than in accordance with any authorisation made by the Controller in this behalf, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to twenty thousand rupees and for the subsequent offences the fine shall not be less than two lakh rupees but may extend to five lakh rupees.",
       "penalty_summary": {
         "first": "improvement notice",
         "second": "up to Rs 20,000",
@@ -491,7 +514,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.52(3)",
@@ -511,7 +535,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": false
+      "requires_legal_review": false,
+      "verified_against_consolidated_act": true
     },
     {
       "id": "Act 2009 s.53(3)",
@@ -531,7 +556,8 @@
       "verified_against_commencement_notification": true,
       "verified_against_amendment_act": false,
       "verified_against_base_act": false,
-      "requires_legal_review": true
+      "requires_legal_review": true,
+      "verified_against_consolidated_act": true
     }
   ],
   "commencement": {
