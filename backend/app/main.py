@@ -6,6 +6,8 @@ import psycopg
 from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
+from pydantic import BaseModel
+from app.rules_qa import answer_from_rule
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
@@ -59,4 +61,21 @@ def get_rule(rule_id: str):
     for c in load_chunks():
         if c["id"] == rule_id:
             return c
+    return JSONResponse(status_code=404, content={"detail": "rule not found"})
+
+class AskRequest(BaseModel):
+    rule_id: str
+    question: str
+
+
+@app.post("/ask")
+def ask(req: AskRequest):
+    for c in load_chunks():
+        if c["id"] == req.rule_id:
+            if c.get("verified_against_gazette") is not True:
+                return JSONResponse(
+                    status_code=409,
+                    content={"detail": "rule not verified; answer withheld"},
+                )
+            return {"rule_id": req.rule_id, "answer": answer_from_rule(c, req.question)}
     return JSONResponse(status_code=404, content={"detail": "rule not found"})
