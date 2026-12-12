@@ -6,17 +6,15 @@ from google import genai
 MODEL = "gemini-3.5-flash-lite"
 
 STOPWORDS = {
-
     "the", "and", "for", "what", "does", "say", "that", "this", "with", "are",
     "from", "under", "rule", "rules", "how", "which", "shall", "any", "may",
     "is", "of", "to", "in", "a", "an", "on", "be", "or", "by", "it", "as",
     "kya", "batao", "bataiye", "bata", "mein", "hai", "hain", "ki", "ke", "ka",
-    "ko", "se", "kaise", "kitna", "kitne", "kaun", "kab", "kaha", "par", "wala","zaroori", "likhna", "chahiye", "hona", "par",
+    "ko", "se", "kaise", "kitna", "kitne", "kaun", "kab", "kaha", "par", "wala",
+    "zaroori", "likhna", "chahiye", "hona",
 }
 
-# Hinglish aur legal terms ke synonyms. Key query word hai, value mein rules ke text wale words.
 SYNONYMS = {
-    
     "mrp": ["retail", "sale", "price"],
     "price": ["retail", "sale", "price"],
     "keemat": ["retail", "sale", "price"],
@@ -58,12 +56,15 @@ SYNONYMS = {
     "lpg": ["liquefied", "petroleum", "gas"],
     "cylinder": ["cylinder"],
     "bidi": ["bidi", "incense", "sticks"],
-    "zaroori": ["required", "declaration"],
-    "likhna": ["declaration", "required"],
+    "incense": ["incense", "sticks"],
     "fruit": ["fruits"],
     "cement": ["cement"],
     "paint": ["paint", "varnish"],
+    "zaroori": ["required", "declaration"],
+    "likhna": ["declaration", "required"],
 }
+
+COMMON = {"package", "packet", "declaration", "required", "label", "pack", "packed", "pre", "made"}
 
 
 def _norm(w: str) -> str:
@@ -101,8 +102,6 @@ def chunk_text(c: dict) -> str:
         return "\n".join(" | ".join(str(v) for v in r.values()) for r in rows)
     return ""
 
-COMMON = {"package", "packet", "declaration", "required", "label", "pack", "packed", "pre", "made"}
-
 
 def search_verified(chunks: list[dict], question: str, k: int = 3) -> list[dict]:
     q = _expanded_query(question)
@@ -126,8 +125,12 @@ def _ask_gemini(context: str, question: str) -> str:
     client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
     prompt = (
         "You answer questions about the Legal Metrology (Packaged Commodities) Rules, 2011. "
-        "Use ONLY the rule texts given below. If the texts do not answer the question, say so. "
-        "Do not add facts from outside the texts. Mention the rule id you used. "
+        "Use ONLY the rule texts given below. "
+        "Give a direct answer first, in one or two sentences. "
+        "If a related provision is present in the texts, explain what it says, even if it does not use the same words as the question "
+        "(for example, 'expiry date' may be covered by 'best before or use before' or by month and year declarations). "
+        "Only say the texts do not contain the answer if no related provision exists at all. "
+        "Do not add facts from outside the texts. Mention the rule id(s) you used in square brackets. "
         "Answer in the same language as the question (Hindi, English, or Hinglish).\n\n"
         f"{context}\n\n"
         f"Question: {question}"
