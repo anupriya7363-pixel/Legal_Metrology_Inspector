@@ -201,8 +201,8 @@
         }
       ],
       "verified_against_gazette": false,
-      "notes": "Corrected: an earlier review called this mandatory; the Gazette text of 4A's lead-in shows it is optional. Visual Gazette check of page still pending. DCA FAQ (30 Nov 2026) reportedly confirms voluntary; not yet verified.",
-      "status": "optional_additional_declaration"
+      "notes": "Not found in the 2011 Gazette scan (rules_compact.pdf, text search and visual check). Needs amendment notification G.S.R. 778(E) or the consolidated Rules. verified_against_gazette remains false.",
+      "status": "pending_amendment_gazette"
     },
     {
       "id": "Rules 2011 r.6(8)",
@@ -210,7 +210,7 @@
       "subrule": "8",
       "heading": "Original dot requirement (omitted)",
       "text": "Every package containing soap, shampoos, tooth pastes and other cosmetics and toiletries shall bear at the top of its principal display panel a red or brown dot for non-vegetarian origin and a green dot for vegetarian origin.",
-      "status": "omitted",
+      "status": "omitted_by_G.S.R.826(E)",
       "amendments": [
         {
           "notification": "G.S.R. 826(E) (Fourth Amendment Rules, 2026)",
@@ -220,7 +220,7 @@
         }
       ],
       "verified_against_gazette": false,
-      "notes": "Omitted by G.S.R. 826(E). Do not treat as an active mandatory provision. Visual Gazette check pending."
+      "notes": "Omitted by G.S.R. 826(E). Not present as active text in the 2011 Gazette scan (rules_compact.pdf, search not found). Not an active provision; verified_against_gazette remains false."
     },
     {
       "id": "Rules 2011 r.7(1)",
