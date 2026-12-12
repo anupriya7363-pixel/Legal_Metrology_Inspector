@@ -31,3 +31,29 @@ def health():
         status_code=503,
         content={"status": "degraded", "db": "error", "detail": err},
     )
+import json
+from pathlib import Path
+
+RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "rules_chunks.json"
+
+
+def load_chunks() -> list[dict]:
+    with open(RULES_PATH, encoding="utf-8") as f:
+        return json.load(f)["chunks"]
+
+
+@app.get("/rules")
+def list_rules():
+    chunks = load_chunks()
+    return [
+        {"id": c["id"], "verified_against_gazette": c.get("verified_against_gazette")}
+        for c in chunks
+    ]
+
+
+@app.get("/rules/{rule_id}")
+def get_rule(rule_id: str):
+    for c in load_chunks():
+        if c["id"] == rule_id:
+            return c
+    return JSONResponse(status_code=404, content={"detail": "rule not found"})
