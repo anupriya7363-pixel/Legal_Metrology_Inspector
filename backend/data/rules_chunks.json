@@ -1647,6 +1647,157 @@
         "(5) The reading of the actual length of the commodity in every package shall be noted carefully and recorded in the Form specified in the Seventh Schedule.",
         "6. Verification of commodities packed by number.- The Director, Controller or any Legal Metrology Officer shall take packages from the sample drawn by him in the manner specified in the Fifth Schedule and determine the extent of error, by actual counting in each such package and may, for that purpose open all packages."
       ]
+    },
+    {
+      "id": "Rules 2011 Fourth Schedule",
+      "rule": "Fourth Schedule",
+      "subrule": null,
+      "source": "Original 2011 Rules, printed pages 75-76 (PDF pages 39-40), visually checked; rows 14 and 19 have partly unclear scan text",
+      "ocr_status": "visually_checked_with_unclear_cells",
+      "verified_against_gazette": false,
+      "amendments": [],
+      "amendment_note": "Rows 14 ('Honey' word) and 19 (opening bracket) are partly unclear in the scan. Set verified_against_gazette to true only after the original paper is checked for these two cells. Confirm against the 2026 consolidated Rules before final.",
+      "heading": "Exceptions referred to in Rule 12(2): commodities in packaged form that may be sold by weight, measure or number",
+      "page": "75-76",
+      "table": {
+        "columns": [
+          "Sl. No.",
+          "Commodity",
+          "Whether declaration to be expressed in terms of weight, measures or number or two or more of them"
+        ],
+        "rows": [
+          {
+            "sl": "1",
+            "commodity": "Aerosol Products",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "2",
+            "commodity": "Acids in liquid form",
+            "declaration": "Weight or volume"
+          },
+          {
+            "sl": "3",
+            "commodity": "Compressed or liquefied gas (but not liquefied petroleum gas) at stated temperature and pressure",
+            "declaration": "Weight and equivalent volume"
+          },
+          {
+            "sl": "4",
+            "commodity": "Curd",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "5",
+            "commodity": "Electric Cables",
+            "declaration": "Length or weight"
+          },
+          {
+            "sl": "6",
+            "commodity": "Electric wire",
+            "declaration": "Length or weight"
+          },
+          {
+            "sl": "7",
+            "commodity": "Fencing wire",
+            "declaration": "Number or weight"
+          },
+          {
+            "sl": "8",
+            "commodity": "Fruits, all kinds",
+            "declaration": "Number or weight"
+          },
+          {
+            "sl": "9",
+            "commodity": "Furnace oil",
+            "declaration": "Weight or volume"
+          },
+          {
+            "sl": "10",
+            "commodity": "Non edible vegetable oil",
+            "declaration": "Weight or volume"
+          },
+          {
+            "sl": "11",
+            "commodity": "Edible oil, Vanaspati, ghee and butter oil",
+            "declaration": "Weight or volume"
+          },
+          {
+            "sl": "12",
+            "commodity": "Heavy residual fuel oil",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "13",
+            "commodity": "Industrial diesel fuel",
+            "declaration": "Volume"
+          },
+          {
+            "sl": "14",
+            "commodity": "Honey, malt-extract, golden syrup treacle",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "15",
+            "commodity": "Ice cream and other similar frozen products",
+            "declaration": "Volume"
+          },
+          {
+            "sl": "16",
+            "commodity": "Liquid chemicals",
+            "declaration": "Weight or volume"
+          },
+          {
+            "sl": "17",
+            "commodity": "Liquefied petroleum gas",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "18",
+            "commodity": "Nails, wood screws",
+            "declaration": "Number or weight"
+          },
+          {
+            "sl": "19",
+            "commodity": "(Paints other than paste paint or solid paint) Varnish, varnish stains, enamels",
+            "declaration": "Volume"
+          },
+          {
+            "sl": "20",
+            "commodity": "Paste paint, solid paint",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "21",
+            "commodity": "Rasgulla, Gulabjamun and other sweet preparations",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "22",
+            "commodity": "Ready-made garments",
+            "declaration": "Number"
+          },
+          {
+            "sl": "23",
+            "commodity": "Sauces, all kinds",
+            "declaration": "Weight"
+          },
+          {
+            "sl": "24",
+            "commodity": "Tyres and tubes",
+            "declaration": "Number"
+          },
+          {
+            "sl": "25",
+            "commodity": "Yarn",
+            "declaration": "Weight or length of yarn"
+          },
+          {
+            "sl": "26",
+            "commodity": "Cosmetics including creams, shampoo, lotions and perfumes",
+            "declaration": "Weight or measure"
+          }
+        ]
+      }
     }
   ],
   "ocr_flags": [
