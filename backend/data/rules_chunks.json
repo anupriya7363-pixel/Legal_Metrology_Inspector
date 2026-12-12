@@ -1656,7 +1656,7 @@
       "ocr_status": "visually_checked_with_unclear_cells",
       "verified_against_gazette": false,
       "amendments": [],
-      "amendment_note": "Rows 14 ('Honey' word) and 19 (opening bracket) are partly unclear in the scan. Set verified_against_gazette to true only after the original paper is checked for these two cells. Confirm against the 2026 consolidated Rules before final.",
+      "amendment_note": "Row 14 ('Honey' word) is partly obscured by a stamp in the scan. Row 19 has no opening bracket in the scan; the closing bracket is as printed. Set verified_against_gazette to true only after the original printed paper is checked for these two cells. Confirm against the 2026 consolidated Rules before final.",
       "heading": "Exceptions referred to in Rule 12(2): commodities in packaged form that may be sold by weight, measure or number",
       "page": "75-76",
       "table": {
@@ -1758,7 +1758,7 @@
           },
           {
             "sl": "19",
-            "commodity": "(Paints other than paste paint or solid paint) Varnish, varnish stains, enamels",
+            "commodity": "Paints other than paste paint or solid paint) Varnish varnish stains, enamels",
             "declaration": "Volume"
           },
           {
