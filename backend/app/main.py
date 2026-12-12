@@ -1,12 +1,15 @@
+import json
 import os
+from pathlib import Path
 
 import psycopg
+from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+
 app = FastAPI(title="Legal Metrology Inspector API")
-
-
 def check_db() -> tuple[bool, str | None]:
     url = os.getenv("DATABASE_URL")
     if not url:
