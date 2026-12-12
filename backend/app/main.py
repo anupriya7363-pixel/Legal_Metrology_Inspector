@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel
-from app.rules_qa import answer_from_rule
+from app.rules_qa import answer_from_rule, answer_from_chunks, search_verified
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
@@ -79,3 +79,16 @@ def ask(req: AskRequest):
                 )
             return {"rule_id": req.rule_id, "answer": answer_from_rule(c, req.question)}
     return JSONResponse(status_code=404, content={"detail": "rule not found"})
+class SearchRequest(BaseModel):
+    question: str
+
+
+@app.post("/ask-search")
+def ask_search(req: SearchRequest):
+    hits = search_verified(load_chunks(), req.question)
+    if not hits:
+        return JSONResponse(status_code=404, content={"detail": "no verified rule matched"})
+    return {
+        "sources": [h["id"] for h in hits],
+        "answer": answer_from_chunks(hits, req.question),
+    }
