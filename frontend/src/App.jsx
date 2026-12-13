@@ -1,122 +1,129 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useEffect, useState } from "react";
+import "./App.css";
+import { T } from "./i18n";
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
+  const [lang, setLang] = useState("en");
+  const [themePref, setThemePref] = useState("system");
+  const [tab, setTab] = useState("scan");
+  const [preview, setPreview] = useState(null);
+  const t = T[lang];
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const apply = () => {
+      const dark = themePref === "dark" || (themePref === "system" && mq.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    };
+    apply();
+    mq.addEventListener("change", apply);
+    return () => mq.removeEventListener("change", apply);
+  }, [themePref]);
+
+  function toggleTheme() {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    setThemePref(isDark ? "light" : "dark");
+  }
+
+  function handleFile(e) {
+    const file = e.target.files?.[0];
+    if (file) setPreview(URL.createObjectURL(file));
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className="app">
+      <header className="topbar">
+        <div className="brand">
+          <span className="logo">⚖</span>
+          <span>{t.brand}</span>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
+        <div className="topbar-actions">
+          <div className="segmented" role="group" aria-label={t.language}>
+            <button className={lang === "en" ? "on" : ""} onClick={() => setLang("en")}>EN</button>
+            <button className={lang === "hi" ? "on" : ""} onClick={() => setLang("hi")}>हिं</button>
+          </div>
+          <button className="icon-btn" onClick={toggleTheme} aria-label={t.toggleTheme} title={t.toggleTheme}>
+            {document.documentElement.dataset.theme === "dark" ? "☀" : "☾"}
+          </button>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      </header>
 
-      <div className="ticks"></div>
+      <main className="content">
+        {tab === "scan" && (
+          <section className="screen">
+            <h1>{t.scanTitle}</h1>
+            <p className="muted">{t.scanDesc}</p>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+            <label className="dropzone">
+              <input type="file" accept="image/*" capture="environment" onChange={handleFile} hidden />
+              {preview ? (
+                <img src={preview} alt={t.preview} className="preview" />
+              ) : (
+                <>
+                  <span className="drop-icon">📷</span>
+                  <strong>{t.upload}</strong>
+                  <span className="muted small">{t.camera}</span>
+                </>
+              )}
+            </label>
+            <p className="muted small center">{t.hint}</p>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+            <button className="primary wide" disabled={!preview}>{t.startCheck}</button>
+            {preview && <p className="muted small center">{t.comingSoon}</p>}
+          </section>
+        )}
+
+        {tab === "history" && (
+          <section className="screen">
+            <h1>{t.historyTitle}</h1>
+            <div className="empty card">
+              <span className="drop-icon">🗂</span>
+              <strong>{t.emptyTitle}</strong>
+              <p className="muted">{t.emptyDesc}</p>
+            </div>
+          </section>
+        )}
+
+        {tab === "settings" && (
+          <section className="screen">
+            <h1>{t.settingsTitle}</h1>
+
+            <div className="card setting">
+              <span>{t.language}</span>
+              <div className="segmented">
+                <button className={lang === "en" ? "on" : ""} onClick={() => setLang("en")}>English</button>
+                <button className={lang === "hi" ? "on" : ""} onClick={() => setLang("hi")}>हिन्दी</button>
+              </div>
+            </div>
+
+            <div className="card setting">
+              <span>{t.theme}</span>
+              <div className="segmented">
+                <button className={themePref === "light" ? "on" : ""} onClick={() => setThemePref("light")}>{t.light}</button>
+                <button className={themePref === "dark" ? "on" : ""} onClick={() => setThemePref("dark")}>{t.dark}</button>
+                <button className={themePref === "system" ? "on" : ""} onClick={() => setThemePref("system")}>{t.system}</button>
+              </div>
+            </div>
+          </section>
+        )}
+      </main>
+
+      <nav className="bottomnav">
+        {[
+          ["scan", "📷", t.scan],
+          ["history", "🗂", t.history],
+          ["settings", "⚙", t.settings],
+        ].map(([key, icon, label]) => (
+          <button key={key} className={tab === key ? "tab on" : "tab"} onClick={() => setTab(key)}>
+            <span className="tab-icon">{icon}</span>
+            <span>{label}</span>
+          </button>
+        ))}
+      </nav>
+    </div>
+  );
 }
-
-export default App
