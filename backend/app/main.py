@@ -13,6 +13,14 @@ from app.rules_qa import answer_from_rule, answer_from_chunks, search_verified, 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 app = FastAPI(title="Legal Metrology Inspector API")
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "rules_chunks.json"
 ACT_PATH = Path(__file__).resolve().parents[1] / "data" / "act_chunks.json"
