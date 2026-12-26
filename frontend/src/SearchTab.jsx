@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API = import.meta.env.VITE_API_URL;
+const API = import.meta.env.VITE_API_URL || "https://legal-metrology-inspector-1.onrender.com";
 
 export default function SearchTab({ t }) {
     const [q, setQ] = useState("");
