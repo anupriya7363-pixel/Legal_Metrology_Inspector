@@ -1,4 +1,4 @@
-# Legal Metrology Inspector
+﻿# Legal Metrology Inspector
 
 A RAG search app over the Legal Metrology (Packaged Commodities) Rules, 2011 and the Legal Metrology Act, 2009. Ask a question in English, Hindi, or Hinglish, and get an answer with citations to the rule sections.
 
@@ -83,23 +83,24 @@ These numbers are illustrative only. The complaints were written by the same aut
 ## Running locally
 
 Backend (from `backend/`):
+```
 python -m uvicorn app.main:app --reload --port 8000
-
+```
 Requires `GEMINI_API_KEY` and the Neon database connection string in the environment.
 
 Frontend (from `frontend/`):
-
+```
 npm run dev
-
+```
 `frontend/.env` sets `VITE_API_URL` (the Render backend URL). The app falls back to the Render URL if the variable is missing.
 
 Evaluation scripts (run from the project root):
-
-python backend/eval/metrics.py # dev set
+```
+python backend/eval/metrics.py                      # dev set
 python backend/eval/metrics.py backend/eval/heldout.json
 python backend/eval/classify.py
 python backend/eval/error_analysis.py
-
+```
 
 ## Status
 
