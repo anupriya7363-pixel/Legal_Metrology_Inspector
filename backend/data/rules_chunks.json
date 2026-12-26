@@ -368,7 +368,7 @@
           "change": "r.4 Explanation 2: importers may make mandatory declarations at bonded warehouses of AEO Tier-2/Tier-3 operators; proviso: retail packages must carry all mandatory declarations before leaving those warehouses. r.27(2)(d): name of Director responsible. r.27(3) proviso: annual update of firm details (address, products, quantities, country of origin). r.27(5): registration certificates valid until cancelled."
         }
       ],
-      "verified_against_gazette": true,
+      "verified_against_gazette": false,
       "notes": "Verified against DCA notification PDF (consumeraffairs.gov.in)."
     },
     {
@@ -385,7 +385,7 @@
           "change": "Rule 2(h): declarations for medical-device packages governed by Medical Devices Rules, 2017. Rule 33: relaxation not applicable where Medical Devices Rules, 2017 apply."
         }
       ],
-      "verified_against_gazette": true,
+      "verified_against_gazette": false,
       "notes": "Use these dates as separate fields; do not merge notification and publication dates."
     },
     {

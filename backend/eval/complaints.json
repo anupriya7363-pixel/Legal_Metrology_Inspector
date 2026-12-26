@@ -1,0 +1,242 @@
+[
+    {
+        "text": "Shampoo ka MRP 150 likha hai but dukandar ne 190 le liye, bill bhi nahi diya.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Packet pe MRP printed hai 120 rupaye, par counter pe mujhse 135 charge kiya gaya.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Shop owner says retail price is higher than the printed MRP on the biscuit pack.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Package par manufacturer ka naam aur address kahin nahi likha tha, sirf brand name tha.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Dal ke packet par common name ya country of origin nahi likha hai, sirf brand likha hai.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "The medicine box has no month and year of manufacture printed anywhere on it.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Packet mein 1 kg likha hai but weight karne par sirf 800 gram nikla.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Oil bottle ki quantity litre mein nahi, sirf count mein likhi hai, aur andar kam tel tha.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Net weight on the rice bag says 5 kg, but the actual content is clearly less than that.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Packet pe likha hai 'approximately 500 gram' aur 'about' bhi likha hai, ye kya bekaar declaration hai?",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Quantity declaration mein 'minimum 250 gm' likha hai, jo confusing aur misleading lagta hai.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "The label says 'not less than 1 litre' which seems to hide the exact quantity.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Sabzi wala 1 kilo ki jagah apne kante se kam tol raha tha, wo bhi non-standard weight se.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Dukandar ka tarazu seal nahi tha aur kaafi purana lag raha tha, weight galat aa raha tha.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "The shopkeeper used an unstamped local measure to sell cooking oil by the litre.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Ek bottle ka MRP 99 hai par shop wale ne mujhse 120 le liye.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Cold drink can pe 40 rupaye MRP likha hai, par fridge wale ne 50 charge kiye.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "The chocolate bar's printed MRP is 50, but the store billed it at 65.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Mobile accessory pack par 299 MRP hai, lekin mall mein 350 par becha gaya.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Medicine strip par MRP 45 likha hai, pharmacy ne 60 ka bill banaya.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Bought a packet of chips marked Rs 20, the cashier insisted on charging Rs 30.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Ghee ke jar par MRP 600 hai, par delivery app ne 680 charge kar diya.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Toothpaste ke tube par MRP 85 hai, lekin kirana wala 100 maang raha tha.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "The label clearly shows Rs 250 but the shop charged an extra service fee on top of it.",
+        "label": "MRP_OVERCHARGE"
+    },
+    {
+        "text": "Package par manufacturer ka address kahin nahi likha, sirf ek phone number tha.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Namkeen ke packet par ingredients ya common name nahi likha tha, sirf brand naam.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "The packet of flour has no importer name or address, though it was clearly imported.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Baby food jar par month aur year of packing missing tha, expiry ka kuch pata nahi chala.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Ghar pe mangwaye gaye paneer ke packet mein na brand ka pata tha na packer ka.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "The cosmetic cream box does not mention the name of the packer anywhere.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Packet par net quantity ka koi declaration nahi hai, sirf product ka naam likha hai.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Ek combo pack mein do products the, lekin dono ke naam aur quantity kahin nahi likhi thi.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "The spice box shows the product name in large font but the common name is missing.",
+        "label": "MISSING_DECLARATION"
+    },
+    {
+        "text": "Oil tin mein 5 litre likha hai, par andar sirf 4.2 litre tha.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Sugar ke bag par 10 kg likha tha, par ghar aakar tola to 9 kg 300 gram nikla.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Milk pouch pe 1 litre ka declaration hai, lekin measure karne par kaafi kam tha.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "The detergent pack says 2 kg but after weighing it at home I got only 1.8 kg.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Dry fruits ka pack 250 gram likha tha, lekin tole par 200 gram aaya.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Tin pe 500 ml net quantity likhi hai, par andar utna nahi tha, bottle half khali thi.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Packet pe 100 pieces likhe hain, lekin count karne par sirf 92 biscuits mile.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "The coffee jar label says 200 g but the contents weigh well below that.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Paint ke dabbe par 4 litre likha tha, par quantity ka unit aur amount dono galat lag rahe the.",
+        "label": "QUANTITY_SHORT"
+    },
+    {
+        "text": "Packet pe likha hai 'about 1 kg' aur 'minimum 900 gram', ye clear nahi hai ki kitna hai.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Label par 'approximately 750 ml' likha hai, jo ek exact quantity nahi batata.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "The pack says 'average 500 gm' which makes it unclear what the consumer actually gets.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Quantity 'not less than 400 gram' likhi thi, jo bahut vague lagti hai.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Dabbe par 'about 2 litre' likha hai, exact quantity kahin nahi batayi gayi.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "The label reads 'approximately 1 kg' on the rice bag, which seems deliberately vague.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Packet par 'minimum 200 g' likha hai, jisse lagta hai ki extra quantity ka koi guarantee nahi.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Label says 'about 6 pieces' instead of an exact count, very misleading.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Bottle par 'approx 1 litre' likha hai, jo galat impression deta hai.",
+        "label": "MISLEADING_WORDS"
+    },
+    {
+        "text": "Sabzi wale ne digital nahi, purana dial wala tarazu use kiya jo kabhi calibrate nahi hua tha.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Dudh wala apne steel ke bartan se naap kar doodh bech raha tha, koi stamp nahi tha.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "The shop used a homemade wooden scoop instead of a standard measure for selling rice.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Tarazu ke upar koi verification stamp nahi tha, aur plate ghisi hui thi.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Kirane wale ne 1 kg ka weight unstamped patthar se tola tha, ye galat hai.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "The vendor weighs vegetables on a broken scale that clearly shows wrong readings.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Petrol pump ke pass ek bina stamp wala measuring jug tha jisse wo doodh bech raha tha.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "Tel bechne ke liye ek purana, unregistered tin use ho raha tha jiska volume pata nahi tha.",
+        "label": "NON_STANDARD_WEIGHT"
+    },
+    {
+        "text": "The seller used a non-verified weighing machine and refused to show its calibration certificate.",
+        "label": "NON_STANDARD_WEIGHT"
+    }
+]

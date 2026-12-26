@@ -1,0 +1,58 @@
+[
+    {
+        "question": "Package par price (MRP) kab likhni zaroori hai?",
+        "gold_id": "Rules 2011 r.6(1)(e)"
+    },
+    {
+        "question": "Importer ka naam aur pata kis package par dena hota hai?",
+        "gold_id": "Rules 2011 r.6(1)(a)"
+    },
+    {
+        "question": "Ek hi package mein do products hon toh unke baare mein kya likhna hota hai?",
+        "gold_id": "Rules 2011 r.6(1)(b)"
+    },
+    {
+        "question": "Declared quantity ko kis standard unit mein likhna hota hai?",
+        "gold_id": "Rules 2011 r.6(1)(c)"
+    },
+    {
+        "question": "Kya package ke upar individual sticker laga kar declaration theek ki ja sakti hai?",
+        "gold_id": "Rules 2011 r.6(3)"
+    },
+    {
+        "question": "Kin packages par manufacturing month aur year likhna zaroori nahi hai?",
+        "gold_id": "Rules 2011 r.6(1)(g) provisos"
+    },
+    {
+        "question": "Customer ko accurate information dene ke liye quantity kaise declare karni chahiye?",
+        "gold_id": "Rules 2011 r.12(1)"
+    },
+    {
+        "question": "Commodity ki quantity sirf number mein kab declare ki jaati hai?",
+        "gold_id": "Rules 2011 r.12(2)"
+    },
+    {
+        "question": "Tax badalne par pre-packed commodity ke retail price ka kya hota hai?",
+        "gold_id": "Rules 2011 r.18(3)"
+    },
+    {
+        "question": "Return ya record mein jhooth likhne par Act mein kya penalty hai?",
+        "gold_id": "Act 2009 s.41(2)"
+    },
+    {
+        "question": "Test centre ki galti par Act mein kya penalty hai?",
+        "gold_id": "Act 2009 s.37(1)"
+    },
+    {
+        "question": "Bina model approval ke weight ya measure bechne ki penalty kya hai?",
+        "gold_id": "Act 2009 s.32"
+    },
+    {
+        "question": "Kya Legal Metrology Act mein pet food ki labelling ka rule hai?",
+        "gold_id": null
+    },
+    {
+        "question": "Kya Rules mein mobile phone ki warranty period likhi hai?",
+        "gold_id": null
+    }
+]

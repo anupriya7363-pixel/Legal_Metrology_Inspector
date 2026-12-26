@@ -1,0 +1,166 @@
+[
+    {
+        "question": "Net quantity kaise declare karni hai?",
+        "gold_id": "Rules 2011 r.6(1)(c)"
+    },
+    {
+        "question": "Mrp package par kahan print honi chahiye?",
+        "gold_id": "Rules 2011 r.6(1)(e)"
+    },
+    {
+        "question": "Quantity declaration mein 'approximately' ya 'about' likhna allowed hai?",
+        "gold_id": "Rules 2011 r.12(6)"
+    },
+    {
+        "question": "Manufacturer ka name aur address package par dena zaroori hai?",
+        "gold_id": "Rules 2011 r.6(1)(a)"
+    },
+    {
+        "question": "Common ya generic name kab declare karna padta hai?",
+        "gold_id": "Rules 2011 r.6(1)(b)"
+    },
+    {
+        "question": "Quantity ko kis unit mein declare karna hai (weight ya volume)?",
+        "gold_id": "Rules 2011 r.12(2)"
+    },
+    {
+        "question": "Kya declaration mein 'minimum' ya 'not less than' likh sakte hain?",
+        "gold_id": "Rules 2011 r.12(6)"
+    },
+    {
+        "question": "Optional additional count declaration kab allowed hai?",
+        "gold_id": "Rules 2011 r.12(3)"
+    },
+    {
+        "question": "Additional information kis panel par dikhani chahiye?",
+        "gold_id": "Rules 2011 r.12(5)"
+    },
+    {
+        "question": "Agar weight ya measure se information poori na ho, toh kya additional declaration chahiye?",
+        "gold_id": "Rules 2011 r.12(4)"
+    },
+    {
+        "question": "Packed commodity ko MRP se zyada price par bechna allowed hai?",
+        "gold_id": "Rules 2011 r.18(2)"
+    },
+    {
+        "question": "Retail sale price ko mitana ya badalna kiske liye mana hai?",
+        "gold_id": "Rules 2011 r.18(5)"
+    },
+    {
+        "question": "Advertisement mein retail sale price likhne par net quantity bhi likhni padti hai?",
+        "gold_id": "Rules 2011 r.31(1)"
+    },
+    {
+        "question": "Advertisement mein net quantity ka font size kaisa hona chahiye?",
+        "gold_id": "Rules 2011 r.31(2)"
+    },
+    {
+        "question": "Alcoholic beverages par MRP declaration ke liye kaunsa law lagta hai?",
+        "gold_id": "Rules 2011 r.6(1)(e) proviso"
+    },
+    {
+        "question": "Kaun se packages par manufacturing month aur year declare karna zaroori nahi hai?",
+        "gold_id": "Rules 2011 r.6(1)(g) provisos"
+    },
+    {
+        "question": "Non-standard weight ya measure use karne par kya penalty hai?",
+        "gold_id": "Act 2009 s.25"
+    },
+    {
+        "question": "Net quantity mein error hone par Act mein kya penalty hai?",
+        "gold_id": "Act 2009 s.36(2)"
+    },
+    {
+        "question": "Non-standard packages bechne ki penalty kahan hai, including e-commerce?",
+        "gold_id": "Act 2009 s.36(1)"
+    },
+    {
+        "question": "Kya Legal Metrology Act mein cryptocurrency trading ka rule hai?",
+        "gold_id": null
+    },
+    {
+        "question": "Net quantity ko standard unit mein kaise likhna hai, aur kaunsi table follow karni hai?",
+        "gold_id": "Rules 2011 r.7(2)"
+    },
+    {
+        "question": "Kya package par individual sticker laga kar declaration badalna allowed hai?",
+        "gold_id": "Rules 2011 r.6(3)"
+    },
+    {
+        "question": "Kya tax revise hone par pre-packed commodity ki price badal sakti hai?",
+        "gold_id": "Rules 2011 r.18(3)"
+    },
+    {
+        "question": "Kya Legal Metrology Act mein non-standard weight bechne ki penalty hai?",
+        "gold_id": "Act 2009 s.27"
+    },
+    {
+        "question": "Kya Act mein false information dene par penalty hai?",
+        "gold_id": "Act 2009 s.41(1)"
+    },
+    {
+        "question": "Weights aur measures ki manufacturing bina registration ke karne par kya penalty hai?",
+        "gold_id": "Act 2009 s.45"
+    },
+    {
+        "question": "Bina registration repair ya sale karne par Act mein kya penalty hai?",
+        "gold_id": "Act 2009 s.46"
+    },
+    {
+        "question": "Registration certificate tamper karne par kya penalty hai?",
+        "gold_id": "Act 2009 s.47"
+    },
+    {
+        "question": "Non-standard units quote ya publish karne par kya penalty hai?",
+        "gold_id": "Act 2009 s.29"
+    },
+    {
+        "question": "Model approve karwaye bina weight ya measure bechne par penalty kya hai?",
+        "gold_id": "Act 2009 s.32"
+    },
+    {
+        "question": "Importer ka registration na karwana kis section mein penalty hai?",
+        "gold_id": "Act 2009 s.38"
+    },
+    {
+        "question": "Inspection ke dauran documents na dene par kya penalty hai?",
+        "gold_id": "Act 2009 s.31"
+    },
+    {
+        "question": "Improvement notice ka palan na karne par kya hota hai?",
+        "gold_id": "Act 2009 s.15(7)"
+    },
+    {
+        "question": "Non-standard weight se commodity deliver karne par penalty kya hai?",
+        "gold_id": "Act 2009 s.34"
+    },
+    {
+        "question": "Services non-standard weight ya measure se dene par penalty kya hai?",
+        "gold_id": "Act 2009 s.35"
+    },
+    {
+        "question": "Act ke tahat appeal kahan ki ja sakti hai?",
+        "gold_id": "Act 2009 s.50(1)"
+    },
+    {
+        "question": "Legal Metrology Act mein online food delivery ki GST rate kya hai?",
+        "gold_id": null
+    },
+    {
+        "question": "Legal Metrology Act mein solar panel efficiency ka standard kya hai?",
+        "gold_id": null
+    },
+    {
+        "question": "Weight ya measure ko alter karne par Act mein kya penalty hai?",
+        "gold_id": "Act 2009 s.26"
+    },
+    {
+        "question": "Non-standard weight ya measure import karne par kya penalty hai?",
+        "gold_id": "Act 2009 s.39"
+    },
+    {
+        "question": "Declaration ki quantity kaisi honi chahiye taaki consumer ko accurate information mile?",
+        "gold_id": "Rules 2011 r.12(1)"
+    }
+]

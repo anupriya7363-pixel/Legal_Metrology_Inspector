@@ -100,7 +100,10 @@ def chunk_text(c: dict) -> str:
     if c.get("table"):
         rows = c["table"].get("rows", [])
         return "\n".join(" | ".join(str(v) for v in r.values()) for r in rows)
+    if c.get("amendments"):
+        return "\n".join(f"{a.get('notification', '')}: {a.get('change', '')}" for a in c["amendments"])
     return ""
+
 
 
 def search_verified(chunks: list[dict], question: str, k: int = 3) -> list[dict]:

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 import { T } from "./i18n";
+import SearchTab from "./SearchTab.jsx";
 
 export default function App() {
   const [lang, setLang] = useState("en");
@@ -110,13 +111,15 @@ export default function App() {
             </div>
           </section>
         )}
+        {tab === "search" && <SearchTab t={t} />}
       </main>
 
       <nav className="bottomnav">
         {[
-          ["scan", "📷", t.scan],
-          ["history", "🗂", t.history],
-          ["settings", "⚙", t.settings],
+          ["scan", "\u{1F4F7}", t.scan],
+          ["search", "\u{1F50D}", t.search],
+          ["history", "\u{1F5C2}", t.history],
+          ["settings", "\u2699", t.settings],
         ].map(([key, icon, label]) => (
           <button key={key} className={tab === key ? "tab on" : "tab"} onClick={() => setTab(key)}>
             <span className="tab-icon">{icon}</span>
